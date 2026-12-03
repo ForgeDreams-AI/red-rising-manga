@@ -144,6 +144,7 @@
       .mirror img { transform: scaleX(-1); filter: brightness(0.6) saturate(0.8); }
       .fallen img { filter: brightness(0.68) sepia(0.25); }
       .dusk img { filter: brightness(0.82) saturate(0.85); }
+      .gilded img { filter: brightness(1.14) sepia(0.28) saturate(1.15); }
 
       /* ---------- lettering ---------- */
       .bubble, .narr, .thought, .shout, .nameplate {
@@ -198,7 +199,11 @@
       .pos-tl { top: 4%; left: 4%; } .pos-tr { top: 4%; right: 4%; }
       .pos-bl { bottom: 5%; left: 4%; } .pos-br { bottom: 5%; right: 4%; }
       .pos-tc { top: 5%; left: 50%; transform: translateX(-50%); }
+      .pos-tl2 { top: 27%; left: 4%; } .pos-tr2 { top: 27%; right: 4%; }
+      .pos-bl2 { bottom: 28%; left: 4%; } .pos-br2 { bottom: 28%; right: 4%; }
+      .pos-mc { top: 42%; left: 50%; transform: translateX(-50%); }
       .bubble.pos-tc, .shout.pos-tc, .thought.pos-tc { transform: translateX(-50%); }
+      .bubble.pos-mc, .shout.pos-mc, .thought.pos-mc { transform: translateX(-50%); }
 
       .black-panel {
         background: #000; border: 2px solid #0d0b09;
@@ -235,7 +240,7 @@
   </head>
   <body>
     <div id="progress"></div>
-    <div id="counter" aria-hidden="true">PANEL 1 / 84</div>
+    <div id="counter" aria-hidden="true">PANEL 1 / 156</div>
 
     <!-- ======================= COVER PAGE ======================= -->
     <header class="coverpage">
@@ -252,7 +257,7 @@
         Helldiver in the mines, and married to a girl who can see the lie.
       </p>
       <div class="meta-row">
-        <span class="chip hot">84 Panels</span>
+        <span class="chip hot">156 Panels</span>
         <span class="chip">New pages: 3 a day</span>
       </div>
       <a class="btn" href="#reader">Start Reading ↓</a>
@@ -263,579 +268,1316 @@
     <div class="reader-wrap" id="reader">
       <main class="reader" id="readerMain">
 
-        <!-- 1 · cold open: the shaft -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-02.webp" alt="Looking straight down a vast mine shaft, rings of rock and lamplight spiraling into blackness" />
+        <!-- E1·1 · prologue: the hall of Golds -->
+        <figure class="panel gilded" data-panel>
+          <img src="assets/img-02.webp" alt="A grand assembly hall in pale gold light, ranks of students seated in perfect order, being told who they are" />
+          <div class="narr pos-tl">Mars. More than seven hundred years from now. A hall full of <span class="red">Golds</span>, being told who they are.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 2 · the drill + Darrow's nameplate -->
+        <!-- E1·2 · the speaker -->
         <figure class="panel" data-panel>
-          <img src="assets/img-03.webp" alt="A massive drill chewing Martian rock, sparks and red dust flying, a small miner riding the rigging above it" />
+          <img src="assets/img-03.webp" alt="A tall Golden speaker at a podium, golden hair and eyes, perfect posture, his face pitiless and certain" />
+          <div class="bubble pos-tr"><small>The Golden speaker</small>Equality is a lie. The strong were made to rule, and the weak were made to serve them.</div>
+          <div class="bubble quiet pos-bl">Power is not given. It is taken, through suffering and blood. Only the fit will survive what is coming.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·3 · the narrator below -->
+        <figure class="panel snub" data-panel>
+          <img src="assets/img-04.webp" alt="A young Red man's eyes in shadow, rust-red, watching from far below the hall, unseen" />
+          <div class="narr pos-tl">He does not see me. None of them do. They were raised soft, and told it made them strong.</div>
+          <div class="thought pos-bl">I was raised in the dark, on hunger and hate and love. That is what made me.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·4 · the vow -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Extreme close-up on Darrow's eyes, hard and still, a faint red reflection in them like a lit fuse" style="height:100%; object-position: 50% 30%" />
+          <div class="narr pos-tl">They call my kind weak. Subhuman. They are <span class="red">wrong</span> — and I will prove it to every last one of them.</div>
+          <div class="thought pos-br">None of you will survive what is coming. I swear it on the dark.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·5 · the shaft -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-06.webp" alt="Looking straight down a vast drill shaft in the helium-3 mines of Lykos, rings of rock and lamplight spiraling into blackness" />
+          <div class="narr pos-tl">Lykos. Six kilometres under Mars. The helium-3 mines — and Lambda clan's <span class="red">Helldiver</span>, riding the drill.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·6 · the drill -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-07.webp" alt="A massive clawDrill bit chewing rock, sparks and red dust flying, a small figure in a patched frysuit riding the rigging above it" />
           <div class="nameplate pos-bl">Darrow<small>Helldiver of Lambda Clan · Lykos</small></div>
+          <div class="thought pos-tr">Lambda takes the Laurel this year. I can feel it in my hands.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 3 · hands -->
+        <!-- E1·7 · father's dance -->
         <figure class="panel" data-panel>
-          <img src="assets/img-04.webp" alt="Extreme close-up of scarred, calloused hands gripping a control lever, a fresh burn crossing one palm" />
-          <div class="thought pos-tr">Lambda takes the Laurel this year. I can feel it.</div>
+          <img src="assets/img-08.webp" alt="Flashback in warm lamplight: a younger Darrow watching his father's feet move in the forbidden Reaping Dance, laughing, mid-step" />
+          <div class="narr pos-bl">My father taught me the steps. Then the Golds tried him, the Grays <span class="red">hanged</span> him — and I refused to cry.</div>
+          <div class="thought pos-tr">Kieran wept. Leanna sang. Eo put a red flower in his boot. I only watched.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 4 · the quota, as a plain narration box -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-05.webp" alt="Darrow standing before the mine's great iron tally board, the clan helium-3 standings marked in amber slates under lamplight" />
-          <div class="narr pos-tl">Helium-3 yield — Lambda climbing. Past <span class="red">quota</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 5 · breath: the flower -->
+        <!-- E1·8 · the stop order -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-01.webp" alt="A single red haemanthus flower lit by a work lamp in the dark of the tunnel" style="height:100%; object-position: 50% 62%" />
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 6 · Eo -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-06.webp" alt="Eo waiting at the tunnel mouth, backlit and smiling, dust on her cheek, a red flower tucked behind her ear" />
-          <div class="nameplate pos-bl">Eo<small>Wife of the Helldiver</small></div>
-          <div class="bubble pos-tr">You're late, Helldiver.</div>
+          <img src="assets/img-07.webp" alt="In the drill tunnel, Narol holds up a hand to stop the work while Darrow turns toward him from the rigging, jaw set" style="height:100%; object-position: 60% 40%" />
+          <div class="narr pos-tl">A gas pocket, maybe. Narol orders the stop — wait for the scanCrew.</div>
+          <div class="bubble pos-tr"><small>Narol, his uncle</small>Hold the drill, boy. We wait for the scan. That is an order.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>A scan costs us the shift. It costs us the Laurel.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 7 · the dance -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-07.webp" alt="Flashback: a young Darrow laughing as he watches his father's feet move in a forbidden dance" />
-          <div class="narr pos-bl">My father taught me the steps. Then they <span class="red">hanged</span> him for them.</div>
+        <!-- E1·8b · the stop order, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-07.webp" alt="Narol, weathered and broad, unmoved; Darrow pleading from the rigging as Kieran and the older miners watch" style="height:100%; object-position: 35% 55%" />
+          <div class="bubble pos-tr"><small>Narol</small>And a gas pocket costs us you. I will not bury my nephew for a prize.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Then let me go down with the hand scanner. I will be quick, uncle. I swear it.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 8 · Laureltide -->
+        <!-- E1·9 · the calculation -->
         <figure class="panel" data-panel>
-          <img src="assets/img-08.webp" alt="The clan hall at Laureltide: banners, raised mugs, Darrow on a bench with his arm around Eo, grinning" />
+          <img src="assets/img-09.webp" alt="Tight close-up on Darrow's scarred hand gripping the lever, knuckles white, drill-glow on one side of his face and shadow on the other" />
+          <div class="thought pos-tc">Wait, and Gamma wins again. Wait, and Lambda goes hungry another year. Eo is already too thin.</div>
+          <div class="bubble pos-bl"><small>Darrow</small>No. I go down with the hand scanner. I make the call.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 9 · the snub -->
+        <!-- E1·10 · down the shaft -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 3/4">
+          <img src="assets/img-06.webp" alt="Darrow dropping down the shaft with a handheld scanner, the drills radiating lethal heat around him, orange-red glow from below" style="height:100%; object-position: 50% 85%" />
+          <div class="narr pos-tl">He disobeys. The drills throw off <span class="red">killing heat</span> as he drops toward the pocket.</div>
+          <div class="thought pos-br">For Lambda. For her. That is the whole of it.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·11 · the smell of death -->
         <figure class="panel snub" data-panel>
-          <img src="assets/img-08.webp" alt="The same hall, the same angle — but the cheering has died as a Gray guard reads from a slate" />
-          <div class="bubble quiet pos-tc"><small>The Gray reads</small>Gamma takes the Laurel.</div>
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 10 · the ducts -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-09.webp" alt="Darrow and Eo crawling through the dark gray ventilation ducts of the Webbery, toward a torn opening spilling green-gold light and leaves" />
-          <div class="bubble whisper pos-tl">Come see what they keep from us.</div>
+          <img src="assets/img-05.webp" alt="Darrow's face beside his bubbling frysuit shoulder, eyes wide, sweat running, realising how far he has gone" />
+          <div class="narr pos-tl">His suit begins to bubble. And he knows that smell. It is the smell of <span class="red">death</span>.</div>
+          <div class="thought pos-bl">I went too far. Narol was right — and I will never say it out loud.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 11 · the garden -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-10.webp" alt="The hidden garden beneath its transparent roof at sunrise: Darrow and Eo lying in real grass among trees, holding hands, watching the first real sunlight of their lives pour through the glass" />
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 12 · caught in the Webbery -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-11.webp" alt="Ugly Dan's scarred face filling the frame, lit from below by his lamp, a boot slamming down among the Webbery's girders and silk" />
-          <div class="shout pos-tc"><span>Reds in our gardens.</span></div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 13 · the square -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-12.webp" alt="The colony square: every Red forced to watch the punishment post, and on a platform a golden figure glowing like the sun" />
-          <div class="nameplate pos-tr">Nero au Augustus<small>ArchGovernor of Mars</small></div>
-          <div class="narr pos-bl">Every Red in Lykos. Made to <span class="red">watch</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 14 · Eo at the post -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-13.webp" alt="Tight close-up of Eo bound at the whipping post, face twisted in pain, tears streaming, the red flower behind her ear coming loose, miners watching behind her" />
-          <div class="narr pos-tl">Forty-eight lashes for me. Then they put <span class="red">her</span> at the post.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 15 · the begging -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-14.webp" alt="Extreme close-up of Darrow's face, tears pouring, eyes huge and desperate, begging up at the armored Gray guard looming over him" />
-          <div class="bubble pos-tr"><small>Darrow, to the Tinpot beside him</small>Please. Take mine. Give me hers — all of hers.</div>
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 16 · the song begins -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-15.webp" alt="Close on Eo's face as the first lash falls — eyes closed, calm, her mouth opening to sing" />
-          <div class="narr pos-tl">She started <span class="red">singing</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 17 · the crowd wakes -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-16.webp" alt="Red faces in the crowd — an old woman, a child, a miner — each slowly lifting their head as the song reaches them" />
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 18 · Nero's order -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-17.webp" alt="Close on Nero's perfect golden face — not angry, bored, decisive — lifting one finger" />
-          <div class="bubble quiet pos-br">Hang her.</div>
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 19 · the hanging, silent -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-18.webp" alt="Silent and wide: the scaffold at dusk, the crowd in shadow below, Darrow dragged forward by guards" />
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 20 · hands, again -->
-        <figure class="panel mirror" data-panel>
-          <img src="assets/img-04.webp" alt="The same scarred hands as before — now closing around Eo's ankles beneath the rope" />
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 21 · the fallen flower -->
-        <figure class="panel crop fallen" data-panel style="aspect-ratio: 16/10">
-          <img src="assets/img-01.webp" alt="The haemanthus from Eo's hair, fallen in the dust of the square, one petal loose beside it" style="height:100%; object-position: 50% 30%" />
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 22 · the burial -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-19.webp" alt="Night in the hidden garden where they watched the sunrise: Darrow digging with his bare hands under blue moonlight, Eo wrapped in cloth beside him, the flower on her chest" />
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 23 · his own hanging -->
-        <figure class="panel crop dusk" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-18.webp" alt="The same scaffold, the same dusk — but now it is Darrow standing on it, his uncle Narol beside him with a flask" style="height:100%; object-position: 50% 0%" />
-          <div class="bubble quiet pos-bl"><small>Narol, his uncle</small>Forgive me, boy.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 24 · black -->
-        <figure class="panel black-panel" data-panel>
-          <div class="narr">Then I <span class="red">woke up</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 25 · the grave -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-20.webp" alt="Darrow's hand bursting out of shallow dirt as he claws free of the grave, Dancer and Harmony standing against a gray sky" />
-          <div class="bubble pos-tr"><small>Dancer</small>Easy, Helldiver. You're dead. That makes you free.</div>
-        </figure>
-        <div class="gap huge"></div>
-
-        <!-- 26 · the ridge -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-21.webp" alt="From behind, small in frame: Darrow cresting a ridge under an enormous bright sky" />
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 27 · the reveal -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-22.webp" alt="A living, terraformed Mars: green fields, forests, a river, and a white-and-gold city on the horizon under a blue sky" />
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 28 · shocked face -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-23.webp" alt="Close on Darrow's mud-streaked face, eyes wide, the green valley and gold light reflected on him for the first time" />
-          <div class="thought pos-bl">Everything they told us…</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 29 · the towering threat -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-24.webp" alt="Looking up at the towering white-and-gold spires of the Golds' city, Darrow a tiny figure at the bottom of the frame" />
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 30 · the eye -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-25.webp" alt="Extreme close-up of Darrow's red eye, the green valley and the golden city reflected in it" />
-          <div class="narr pos-tc">…was a <span class="red">lie</span>.</div>
-        </figure>
-        <div class="gap huge"></div>
-
-        <!-- 1 · black -->
-        <figure class="panel black-panel" data-panel>
-          <div class="narr">I died at <span class="red">nine</span> in the morning, in front of everyone I knew.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 2 · the dirt moves -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-20.webp" alt="Darrow's hand bursting out of shallow dirt as he claws free of the grave in a dark abandoned mine" />
-          <div class="narr pos-tl">Then the dirt <span class="red">moved</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 3 · breathing -->
+        <!-- E1·12 · cutting free -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-20.webp" alt="Closer: fingers clawing up through loose soil and rock" style="height:100%; object-position: 50% 18%" />
-          <div class="thought pos-tr">Breathing. Wrong — but breathing.</div>
+          <img src="assets/img-09.webp" alt="Darrow cutting his trapped boot free with his slingBlade, the back of his hand burning pink against the drill as he pulls clear" style="height:100%; object-position: 30% 60%" />
+          <div class="narr pos-bl">He cuts himself free with his slingBlade and burns the back of his hand on the drill. He lives. <span class="red">Barely</span>.</div>
+          <div class="thought pos-tr">Narol was right about the danger. I keep that to myself.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 4 · by feel -->
+        <!-- E1·13 · the gravLift -->
         <figure class="panel" data-panel>
-          <img src="assets/img-04.webp" alt="Scarred, calloused hands scrabbling through dirt in near darkness" />
-          <div class="narr pos-bl">I clawed out by feel. The way I ride the drill.</div>
+          <img src="assets/img-10.webp" alt="Miners packed shoulder to shoulder in the rising gravLift, Darrow steadying a young Gamma miner who failed to secure his harness" />
+          <div class="narr pos-tl">Shift's end. The gravLift climbs six kilometres to the depot — and Darrow catches a Gamma boy who forgot his harness.</div>
+          <div class="thought pos-bl">Even a Gamma is still a Red. Down here, that has to count for something.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 5 · rope-burned -->
-        <figure class="panel snub" data-panel>
-          <img src="assets/img-23.webp" alt="Darrow's mud-streaked face in cold gray light, dazed, a dark rope bruise circling his neck" />
-          <div class="narr pos-tl">Rope-burned neck. Head swimming in Narol's flask-stink.</div>
+        <!-- E1·14 · Ugly Dan -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-11.webp" alt="Ugly Dan, Gray garrison captain, scarred and sneering, leaning into Darrow's face at the depot, lit from below by his lamp" />
+          <div class="narr pos-tl">Ugly Dan, captain of the Grays. He taunts Darrow, and makes a crude remark about Eo.</div>
+          <div class="bubble pos-tr"><small>Ugly Dan</small>Bow, Helldiver. And keep your little wife close tonight. A pretty thing like that — shame to waste her on a miner.</div>
+          <div class="thought pos-bl">One day I will cut his throat for that. Not today. Today I bow.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 6 · somebody's plan -->
+        <!-- E1·15 · Dago's warning -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-23.webp" alt="Extreme close on Darrow's eyes, clearing as the realization lands" style="height:100%; object-position: 50% 30%" />
-          <div class="thought pos-bl">Drugged. Buried alive. Somebody's plan.</div>
+          <img src="assets/img-10.webp" alt="In the depot shadow, Dago speaks calmly, almost pitying, while Darrow stares at him, the triumph of the day draining from his face" style="height:100%; object-position: 20% 40%" />
+          <div class="narr pos-tl">Dago, Gamma's Helldiver, stops him on the way out — with a warning.</div>
+          <div class="bubble pos-tr"><small>Dago</small>Your clan pulled more than us today. It will not matter. Raw numbers never decide the Laurel.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Then what does?</div>
+          <div class="bubble quiet pos-br"><small>Dago</small>Who they want to win. That is all it ever was.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 7 · grave-dirt he knows -->
+        <!-- E1·16 · the Flush -->
         <figure class="panel dusk" data-panel>
-          <img src="assets/img-19.webp" alt="Blue-dark memory: a grave dug by hand in the hidden garden under moonlight" />
-          <div class="narr pos-bl">I know grave-dirt. I dug <span class="red">hers</span> with these hands.</div>
+          <img src="assets/img-05.webp" alt="Darrow standing apart in the Flush, water running over his burn, face distant, remembering a boy hanged for stealing food" />
+          <div class="narr pos-tl">In the Flush, Darrow remembers the songs and dances — the one resistance the Society lets them keep. And the boy <span class="red">hanged</span> for stealing food.</div>
+          <div class="narr pos-bl2">The boy's mother died soon after. Eo left a red haemanthus outside their door.</div>
+          <div class="thought pos-br">They hang us for hunger, then sing about our sacrifice. I am tired of the song.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 8 · the abandoned mine -->
+        <!-- E1·17 · two surprises -->
         <figure class="panel" data-panel>
-          <img src="assets/img-02.webp" alt="The vast dark of the abandoned mine around him, rings of rock falling away into blackness" />
-          <div class="narr pos-tl">An abandoned mine. A grave no one would ever come looking in.</div>
+          <img src="assets/img-12.webp" alt="Eo tending Darrow's burned hand with a webwrap, gentle and focused, red hair tied back, dust on her cheek, smiling up at him" />
+          <div class="nameplate pos-bl">Eo<small>Wife of the Helldiver</small></div>
+          <div class="narr pos-tl">Home. Eo wraps his burn — and tells him she has two surprises for him tonight.</div>
+          <div class="bubble pos-tr"><small>Eo</small>Two surprises, Helldiver. But first, let me look at that hand.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 9 · the flower, breath -->
+        <!-- E1·17b · two surprises, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-12.webp" alt="Eo close, warm in the lamplight, teasing him as the holoCan behind them plays the Sovereign praising Red sacrifice" style="height:100%; object-position: 50% 30%" />
+          <div class="bubble pos-tr"><small>Darrow</small>Lambda wins the Laurel tomorrow. I have a surprise for you as well.</div>
+          <div class="bubble quiet pos-bl"><small>Eo</small>Then tonight is ours, whatever tomorrow brings.</div>
+          <div class="bubble quiet pos-br"><small>Darrow</small>Tell me one of them, at least. One small hint.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·17c · no hint -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
+          <img src="assets/img-12.webp" alt="Eo shaking her head, smiling, refusing him the secret" style="height:100%; object-position: 50% 18%" />
+          <div class="bubble pos-tc"><small>Eo</small>No. A surprise that is told is no surprise at all. Be patient, Helldiver.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·18 · to the Common -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-02.webp" alt="Laureltide: Lambda walking the tunnelroads toward the Common, banners and singing miners in warm lamplight, Darrow and Eo hand in hand at the front" />
+          <div class="narr pos-tl">Laureltide. Lambda walks to the Common — while the holoCan blames the Sons of Ares for a bombing that killed Reds and Oranges.</div>
+          <div class="thought pos-bl">Rebels. Terrorists, far away. Their bombs only slow the work of making Mars a home.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·19 · the dance -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-02.webp" alt="The celebration in full swing in the Common — singing, dancing, mugs raised — Darrow dancing with Eo, laughing, his feet in the steps Narol taught him" style="height:100%; object-position: 70% 50%" />
+          <div class="narr pos-tl">Narol taught him the music, the movement — the forbidden Reaping Dance tied to his father.</div>
+          <div class="bubble pos-tr"><small>Eo</small>There he is. My Helldiver can dance after all.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Only because you are leading me, wife.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·20 · the skeleton -->
+        <figure class="panel snub" data-panel>
+          <img src="assets/img-13.webp" alt="At the edge of the warm celebration, a skeleton hanging from the gallows, lit cold against the lamplight, Darrow's smile fading as he sees it" />
+          <div class="narr pos-tl">A skeleton hangs from the gallows — a shadow, a reminder of his father's fate. And the failed peaceful protest they call the Dancer's Rebellion.</div>
+          <div class="thought pos-bl">They hanged him for dancing. They hanged them for asking. I dance anyway — and I do not know why.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·21 · the fight -->
+        <figure class="panel snub crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-02.webp" alt="Darrow and a drunken Narol chest to chest, shouting, miners pulling them apart, Eo's mother nearby with her hand to her mouth" style="height:100%; object-position: 40% 45%" />
+          <div class="narr pos-tl">Eo's mother praises Darrow as his father's son — and Narol, drunk, turns on him.</div>
+          <div class="bubble pos-tr"><small>Eo's mother</small>Look at him — his father's son, every inch. Dale would be proud tonight.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>What is the matter, Uncle? What did I say?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·21b · the fight, continued -->
+        <figure class="panel snub crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-02.webp" alt="Narol shouting in Darrow's face while Eo reaches for Darrow's arm to pull him back" style="height:100%; object-position: 60% 60%" />
+          <div class="bubble pos-tr"><small>Narol</small>Shut your mouth, boy. You know nothing of him.</div>
+          <div class="bubble quiet pos-bl"><small>Eo</small>Enough. Both of you. Tonight is Laureltide.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·22 · Podginus arrives -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-14.webp" alt="The Common going quiet as MineMagistrate Podginus arrives with Grays, a slate in his hand, to hand out the allotments and announce the Laurel" />
+          <div class="narr pos-tl">Podginus notes that Mu and Chi missed quota — though Darrow knows they lost miners in a gas explosion.</div>
+          <div class="bubble pos-tr"><small>Podginus</small>Mu and Chi fell short this month. Let that be a lesson in discipline.</div>
+          <div class="thought pos-bl">They did not fall short. They died. And he calls it discipline.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·23 · Gamma takes the Laurel -->
+        <figure class="panel snub" data-panel>
+          <img src="assets/img-02.webp" alt="The same celebration, the same angle — but the cheering has died as Podginus reads from the slate and Gamma's name is called" />
+          <div class="narr pos-tl">Darrow expects Lambda's greater pull to win the prize. It does not.</div>
+          <div class="bubble quiet pos-tc"><small>Podginus reads</small>Gamma takes the Laurel.</div>
+          <div class="thought pos-bl">We pulled more. We bled more. And still Gamma. The contest was never a contest.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·24 · pulled away from anger -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-12.webp" alt="Darrow rigid with anger, fists clenched, while Eo takes his face in both hands and turns him toward her, warm and certain" style="height:100%; object-position: 50% 22%" />
+          <div class="narr pos-tl">In the Common, Darrow sees it clearly: the contest is rigged to keep clans hating each other, not the Society.</div>
+          <div class="bubble pos-tr"><small>Eo</small>Come away from that anger, husband. It will eat you and leave nothing for me.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>They stole it, Eo. In front of all of us.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·24b · pulled away, continued -->
+        <figure class="panel crop mirror" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-12.webp" alt="Eo holding his gaze, steady, while the souring celebration blurs behind them" style="height:100%; object-position: 50% 35%" />
+          <div class="bubble pos-tr"><small>Eo</small>I know. I watched them steal it too. But anger at Gamma is what they want from us.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Then what do you want from me?</div>
+          <div class="bubble quiet pos-br"><small>Eo</small>Dance with me. And after — I have something to show you.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·25 · the ducts -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-15.webp" alt="Darrow and Eo in the dark ducts of the Webbery, holding hands, facing a hatch spilling green-gold light — Eo ahead, leading him toward it" />
+          <div class="narr pos-tl">She leads him through a newly exposed ventilation duct in the Webbery. On the way, he plucks a haemanthus bulb from the wall and hands it to her — his gift. She splits it: one half hers, one half his.</div>
+          <div class="bubble whisper pos-tr"><small>Eo</small>Keep crawling. Quiet now. What I am showing you, no Red is meant to see.</div>
+          <div class="thought pos-bl">Her voice is steady. Mine would shake. I follow her into the dark.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·26 · the garden -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-16.webp" alt="The hidden garden beneath its transparent roof at sunrise: grass, trees, living insects, stars above — Darrow and Eo lying among the trees in the first real sunlight of their lives" />
+          <div class="narr pos-tl">A hidden garden, beneath a transparent roof. Grass. Trees. Living insects. Stars — and the <span class="red">sunrise</span>, with his own eyes, for the first time.</div>
+          <div class="thought pos-bl">Green. I had no word for how green it is. I thought the world was rust and rock.</div>
+          <div class="bubble pos-br"><small>Eo</small>Look, Darrow. Look at what they keep from us.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·27 · slaves, not pioneers -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-16.webp" alt="In the garden, sunrise light on their faces, Eo sitting up among the grass, earnest and plainspoken, Darrow lying back, torn" style="height:100%; object-position: 30% 60%" />
+          <div class="narr pos-tl">Eo uses the garden to challenge everything he believes: their labour and blood give them a claim to Mars. They are slaves, not honoured pioneers.</div>
+          <div class="bubble pos-tr"><small>Eo</small>We dig, we bleed, we die — and they call us pioneers. Pioneers get to see the sky, Darrow.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>We sacrifice. That is what Reds do. My father died for it.</div>
+          <div class="bubble quiet pos-br"><small>Eo</small>Dying for a cause is not the same as fighting for one.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·28 · his father's dream -->
+        <figure class="panel dusk" data-panel>
+          <img src="assets/img-05.webp" alt="Tight close-up on Darrow's face, sunrise gold on one side, garden shadow on the other, eyes wet, jaw clenched, Eo's hand on his chest" />
+          <div class="thought pos-tl">My father had the dream and it changed nothing. They hanged him and the mines went on digging.</div>
+          <div class="bubble pos-tr"><small>Eo</small>Your father had the right dream, Darrow. He only lacked the will to fight for it.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Fighting gets Reds killed. I will not risk you. Not for a dream.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·29 · live for more — the payoff -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-16.webp" alt="Faces close in full sunrise light, Eo holding Darrow's face in both hands, warm and certain and unafraid, his eyes wide with tears held back, the haemanthus red against the green" style="height:100%; object-position: 50% 45%" />
+          <div class="narr pos-tl">She tells him to act — to use the standing others already give him, and lead toward freedom, even at the risk of both their lives.</div>
+          <div class="bubble pos-tr"><small>Eo</small>I live for you, husband. But I live for more than us — for the hope our children are born free.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>I live for you. Only you. That has always been enough.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·29b · live for more, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-12.webp" alt="Eo in the sunrise light, certain, asking the hardest thing she has ever asked him" style="height:100%; object-position: 50% 25%" />
+          <div class="bubble pos-tc"><small>Eo</small>Then live for more. That is what I am asking. Live for more.</div>
+          <div class="thought pos-bl">She is asking me to risk her. I cannot. I will not. And I already know I am losing her to this.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·30 · caught in the Webbery -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-11.webp" alt="Ugly Dan stepping into the lamplight among the Webbery's girders and silk, thumper in hand, three Grays behind him, scarred face lit from below" style="height:100%; object-position: 50% 20%" />
+          <div class="narr pos-tl">On the way back through the Webbery, a voice catches them outside the permitted zones. Ugly Dan — and three Grays.</div>
+          <div class="bubble pos-tr"><small>Ugly Dan</small>Reds. In the gardens. Out of bounds, out past curfew — both of you.</div>
+          <div class="bubble quiet pos-bl"><small>Eo</small>Fight, Darrow. Fight them now.</div>
+          <div class="bubble quiet pos-br"><small>Darrow</small>No. If we fight, we both die here. I will not lose you in a duct.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·31 · the Pot -->
+        <figure class="panel snub" data-panel>
+          <img src="assets/img-17.webp" alt="Cold gray cells in the Pot: Darrow alone with his head in his hands, Eo in her own cell sitting straight and calm, waiting out three days apart" />
+          <div class="narr pos-tl">Three days in separate cells in the Pot. Then Bridge brings them together — to the Common, for public punishment.</div>
+          <div class="thought pos-bl">Three days, and I do not know if she is alive. That is the punishment before the punishment.</div>
+          <div class="bubble quiet pos-br"><small>Bridge, an older Gray</small>Out you come, both of you. The ArchGovernor is watching today. Walk straight.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·32 · forty-eight lashes -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-14.webp" alt="The colony square, every Red forced to watch: Darrow stripped to the waist at the post under the lash, and on a raised platform Nero au Augustus watching with his retinue and cameras" />
+          <div class="nameplate pos-tr">Nero au Augustus<small>ArchGovernor of Mars</small></div>
+          <div class="narr pos-tl">Darrow is given forty-eight lashes by the twenty-four headTalks, while Nero au Augustus watches with his retinue and cameras.</div>
+          <div class="thought pos-bl">Count them. Do not scream. Do not give them the sound.</div>
+          <div class="bubble quiet pos-br"><small>Ugly Dan, for the cameras</small>Poor boy. Such a shame, such a waste — all for a walk in the wrong place.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·32b · the performance -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-14.webp" alt="The square from the crowd's side, the cameras rolling, the golden platform bright and clean above the gray-brown press of Reds" style="height:100%; object-position: 65% 40%" />
+          <div class="thought pos-tc">He performs sympathy for the cameras. I hear every false word through the pain.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·33 · Eo at the post -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-18.webp" alt="Tight close-up of Eo bound at the whipping post, face twisted in pain, tears streaming, the red flower behind her ear coming loose, miners watching behind her" />
+          <div class="narr pos-tl">Then Eo is whipped.</div>
+          <div class="thought pos-bl">Augustus does not even look at me. We are nothing to him. Less than nothing.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·33b · begging the Tinpot -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-19.webp" alt="Extreme close-up of Darrow, lashed and bleeding, lunging toward the Tinpot guard beside him, face desperate, tears and blood, hands reaching" />
+          <div class="narr pos-tl">Darrow begs the Tinpot guard beside him to end it — and offers to take her punishment himself.</div>
+          <div class="bubble pos-tr"><small>Darrow</small>Stop it. Please — stop. Take me instead. Lash me. I will take every one of hers.</div>
+          <div class="bubble quiet pos-bl"><small>The Tinpot guard</small>Orders are orders, Red. Stand back.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·34 · the song -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-20.webp" alt="Close on Eo's face as the thirteenth lash falls — eyes closed, barely smiling, her mouth opening to sing while the crowd behind her begins to lift their heads" />
+          <div class="narr pos-tl">After her thirteenth lash, she begins the <span class="red">forbidden song</span> — the one Darrow has heard only once before. The lashes stop. Silence is the panel.</div>
+          <div class="thought pos-bl">That song. I know that song. She is singing it for all of us — and no one else dares to join her.</div>
+          <div class="narr pos-br2">She sings. Her voice carries across the silent square.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·35 · let her finish -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-03.webp" alt="Close on Nero's face: not angry — bored, then decisive, one finger lifted, the cameras still rolling behind him" style="height:100%; object-position: 50% 25%" />
+          <div class="narr pos-tl">Augustus orders that she be allowed to finish, and tells the cameras to keep recording. When the song ends, he challenges the gathered Reds to join her. No one does.</div>
+          <div class="bubble pos-tr"><small>Nero au Augustus</small>Let her finish. Keep the cameras rolling — what cannot be shown, we will cut.</div>
+          <div class="bubble quiet pos-bl">Sing with her, then. All of you. No one? Good. That is what I thought.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·35b · hang her -->
+        <figure class="panel crop mirror" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-03.webp" alt="Nero's perfect golden face, empty eyes, the order given the way a man orders lunch" style="height:100%; object-position: 50% 40%" />
+          <div class="shout pos-tc"><span>Hang her.</span></div>
+          <div class="thought pos-bl">He says it the way a man orders lunch. And the crowd — my people — say nothing.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·36 · last words -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-13.webp" alt="The gallows at dusk: Eo standing on the scaffold, fierce and certain, raising the crushed haemanthus he gave her, Darrow below in the crowd held back by Grays" />
+          <div class="narr pos-tl">On the gallows, asked for her last words, she calls for Dio and whispers to her. Then she looks only at Darrow.</div>
+          <div class="bubble whisper pos-tr"><small>Eo, mouthed to Darrow alone</small>Live for more.</div>
+          <div class="shout pos-mc"><span>Break these chains!</span></div>
+          <div class="bubble quiet pos-br"><small>Darrow</small>Eo! EO!</div>
+          <div class="thought pos-bl">She is not afraid. She is the bravest thing I have ever seen — and I cannot save her.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E1·37 · the hanging — the one silent panel -->
+        <figure class="panel snub" data-panel>
+          <img src="assets/img-13.webp" alt="Silent and wide: Eo on the scaffold at dusk, the rope, the crowd below in shadow, Darrow dragged forward by Grays to close his hands around her ankles" />
+        </figure>
+        <div class="gap huge"></div>
+
+        <!-- E1·38 · the Dirge -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-10.webp" alt="The Common at night, the crowd answering her death with the Fading Dirge — fists thumping on chests in rhythm, heads bowed — Darrow kneeling broken in the dust" />
+          <div class="narr pos-tl">The crowd answers her death with the Fading Dirge. His family and hers stay near him all night — they fear he will kill himself.</div>
+          <div class="thought pos-bl">She is gone. The song is gone. There is nothing left in me but the weight of her feet in my hands.</div>
+          <div class="bubble quiet pos-br"><small>Leanna, his sister</small>We are staying, brother. All night. Do not ask us to leave.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·39 · Narol in the tunnel -->
+        <figure class="panel mirror" data-panel>
+          <img src="assets/img-06.webp" alt="An old tunnel in cold lamplight: Narol confronting Darrow as he slips out to take Eo's body, then walking with him toward the Common, flask pressed into his hands" />
+          <div class="narr pos-tl">He slips out through an old tunnel, intending to take Eo's body — a crime punishable by death. Narol confronts him, then walks with him.</div>
+          <div class="bubble pos-tr"><small>Narol</small>You mean to steal her down. Then I walk with you. I will not watch you go alone.</div>
+          <div class="bubble quiet pos-bl">Finish the flask. Your father would tell you the same as she did — break these chains, boy.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·39b · Narol, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-09.webp" alt="Scarred hands passing a flask in the tunnel dark, the younger pair closing around it" style="height:100%; object-position: 50% 45%" />
+          <div class="bubble pos-tr"><small>Darrow</small>I buried her once already, in my head. I will bury her properly, in the earth.</div>
+          <div class="bubble quiet pos-bl"><small>Narol</small>Then go, and do not look back at me. I will not be able to watch you climb that gallows twice.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·40 · the burial -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-21.webp" alt="Night in the hidden garden, moonlight blue: Darrow digging with his bare hands, Eo wrapped in cloth beside him, his back striped with lash marks, half the haemanthus placed at her heart" />
+          <div class="narr pos-tl">He cuts Eo down alone and carries her through the Webbery. Leanna and the working women help him, silently, to the duct. He buries her in the garden where they watched the sunrise. He takes the scarlet headband she made him from her pocket — his, to keep.</div>
+          <div class="thought pos-bl">Half the flower at her heart. Half in my pocket. Half of us, each.</div>
+          <div class="thought pos-br2">I buried her where the sun touched her face. It is the only holy ground I know.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·41 · arrested -->
+        <figure class="panel crop dusk" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-13.webp" alt="Darrow on the gallows at nine in the morning, dizzy and slow, calling Dio forward to ask what Eo told her" style="height:100%; object-position: 50% 0%" />
+          <div class="narr pos-tl">Back in the township, Kieran strikes him and the family mourns. Ugly Dan arrests him for taking Eo's body. On the gallows, dizzy and slow, he asks Dio what Eo told her.</div>
+          <div class="bubble pos-tr"><small>Dio, Eo's sister</small>She loved you. That is all she said to me. She loved you.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>That is all? Nothing else? No message, no last wish?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·41b · arrested, continued -->
+        <figure class="panel snub crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow's face, grief-stricken, as the truth of her last words lands and the Grays close in" style="height:100%; object-position: 50% 35%" />
+          <div class="bubble pos-tr"><small>Dio</small>She loved you. What more message does a wife need to leave?</div>
+          <div class="thought pos-bl">Dying from grief betrays her. She told me to live — and I chose death instead. Too late now.</div>
+          <div class="bubble quiet pos-br"><small>Ugly Dan</small>Nine in the morning, Helldiver. Up you go.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E1·42 · the trapdoor -->
+        <figure class="panel black-panel" data-panel>
+          <div class="narr">The trapdoor opens. Narol <span class="red">winks</span> — and pulls his feet.</div>
+        </figure>
+        <div class="gap huge"></div>
+
+        <!-- E2·1 · black -->
+        <figure class="panel black-panel" data-panel>
+          <div class="narr">The floor fell away. Then — nothing. Then <span class="red">dirt</span> in my mouth.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·2 · buried -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-22.webp" alt="In darkness, dirt pressing in from all sides, Darrow's eyes snapping open wide and panicked, dust on his lashes, a hand clawing upward through the soil" style="height:100%; object-position: 50% 18%" />
+          <div class="narr pos-tl">He wakes buried beneath the earth, in an abandoned mine — instead of in the afterlife he expected.</div>
+          <div class="thought pos-br">I am dead. I should be dead. Why can I feel the dirt?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·3 · the hand -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-22.webp" alt="An abandoned mine tunnel in cold gray light: a hand bursting out of a shallow, hastily dug grave in the dirt floor, dust hanging in the air" />
+          <div class="thought pos-tc">My hand. My own hand, reaching out of my own grave.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·4 · clawing out -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-22.webp" alt="Darrow clawing his way out of the shallow grave, gasping, mud-covered, frysuit torn, rope burn raw around his neck, face wild for air" style="height:100%; object-position: 50% 45%" />
+          <div class="narr pos-tl">He claws his way out, gasping — and realises he survived the hanging.</div>
+          <div class="bubble pos-tr"><small>Darrow</small>Air — air — I need —</div>
+          <div class="thought pos-bl">I felt the rope. I felt my feet pulled. I should not be breathing.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·5 · where am I -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-06.webp" alt="Darrow on his knees in the abandoned mine: rusted supports, dead lamps, a collapsed tunnel mouth, dust drifting in a shaft of gray light, nothing alive" />
+          <div class="narr pos-tl">An abandoned mine. No crowd. No gallows. No one waiting to cut him down — because no one knows he is here.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Where — where am I? This is not the Common. This is not anywhere.</div>
+          <div class="thought pos-br">Somebody put me here. Somebody dug this grave on purpose.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·6 · the neck -->
+        <figure class="panel snub crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Extreme close-up: Darrow's trembling fingers touching the raw rope-burned wound around his neck — burned, but not broken — his eyes disbelieving" style="height:100%; object-position: 50% 55%" />
+          <div class="narr pos-tl">The wound around his neck. The lingering lethargy in his limbs. His body is slow, drugged-slow.</div>
+          <div class="thought pos-bl">My neck should be broken. It is burned, not broken. Something stopped the rope from finishing me.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·7 · the flask -->
+        <figure class="panel crop dusk" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-13.webp" alt="Flashback in warm dusk light: Narol on the scaffold beside Darrow, flask in hand, winking — then the present, Darrow's eyes widening as the memory lands" style="height:100%; object-position: 50% 10%" />
+          <div class="narr pos-tl">His memory of Narol's flask. The wink. The hands pulling his feet.</div>
+          <div class="thought pos-bl">Narol's flask. He made me drink. He winked — and then he pulled my feet.</div>
+          <div class="thought pos-br2">He did not kill me. He saved me. And I do not know why.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·8 · the inference -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow's face in gray light, dirt-streaked, eyes narrowing from panic into thought, his shaking hand steadying against the grave's edge" style="height:100%; object-position: 50% 30%" />
+          <div class="thought pos-tl">Drugged. Buried. Hidden. Narol planned this — every part of it, down to the wink.</div>
+          <div class="bubble pos-br"><small>Darrow</small>Uncle. What did you do to me? What did you make me part of?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·9 · breath panel: the grave -->
+        <figure class="panel crop fallen" data-panel style="aspect-ratio: 16/10">
+          <img src="assets/img-22.webp" alt="Breath panel, no people: the shallow grave in the dirt, footprints leading away from it, a broken piece of rope lying beside it in cold gray light" style="height:100%; object-position: 50% 80%" />
+          <div class="narr pos-bl">A shallow grave, a cut rope, and a man who was meant to be dead — walking away from both.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·10 · Eo, first -->
         <figure class="panel crop fallen" data-panel style="aspect-ratio: 16/10">
           <img src="assets/img-01.webp" alt="Half of a red haemanthus flower, kept in his pocket, petals crushed but still red" style="height:100%; object-position: 50% 40%" />
-          <div class="narr pos-bl">Half a haemanthus in my pocket. The other half is on her heart, in the garden ground.</div>
+          <div class="thought pos-tc">Eo. I buried you in the garden, and then I went to die beside you. I failed at that too.</div>
+          <div class="thought pos-bl">Live for more, she said. I am alive. I do not know what living is for now.</div>
         </figure>
         <div class="gap big"></div>
 
-        <!-- 10 · all Lykos watched -->
-        <figure class="panel snub" data-panel>
-          <img src="assets/img-12.webp" alt="Memory, desaturated: the colony square and the scaffold, the whole township forced to watch" />
-          <div class="narr pos-tl">This morning, all of Lykos watched me <span class="red">hang</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 11 · Eo -->
-        <figure class="panel dusk" data-panel>
-          <img src="assets/img-06.webp" alt="Memory of Eo in warm tunnel light, smiling, a red flower behind her ear" />
-          <div class="thought pos-bl">She's in the garden ground. I was supposed to be in the dirt beside her.</div>
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 12 · headlights -->
+        <!-- E2·11 · headlights -->
         <figure class="panel" data-panel>
-          <img src="assets/img-26.webp" alt="Headlights in the dark: an armored mining tumbler rolling down the tunnel road toward the grave" />
-          <div class="narr pos-tl">Headlights. Somebody was coming for the corpse.</div>
+          <img src="assets/img-23.webp" alt="Two headlights cutting through dust and dark down the abandoned tunnel, growing larger — a mining tumbler approaching the grave" />
+          <div class="narr pos-tl">Headlights in the dark. A tumbler arrives — and two masked Reds step out.</div>
+          <div class="thought pos-bl">Grays? No. The lights are wrong. The shape is wrong. Who comes to a dead mine for a dead man?</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 13 · masked Reds -->
+        <!-- E2·12 · gently collected -->
         <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
-          <img src="assets/img-26.webp" alt="Two masked figures riding in the open back of the tumbler, silhouetted against the tunnel lamps" style="height:100%; object-position: 30% 45%" />
-          <div class="narr pos-bl">Two masked Reds. They lifted me like I was made of glass.</div>
+          <img src="assets/img-23.webp" alt="Two masked Reds approaching Darrow gently, hands open and empty, unhurried — a woman confident in her stance, a man hanging back a step" style="height:100%; object-position: 30% 45%" />
+          <div class="narr pos-tl">Two masked Reds gently collect him. They do not grab him. They do not hurry him. They have done this before.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>Easy, Helldiver. Easy. We are not here to hurt you.</div>
+          <div class="bubble quiet pos-bl"><small>Ralph</small>We — we only want to help you up. That is all. Just up.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 14 · Harmony -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-27.webp" alt="Harmony pulling her mask down, one side of her face scarred by an old steam burn, lit from below by the tumbler's lamp" />
+        <!-- E2·12b · collected, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
+          <img src="assets/img-23.webp" alt="Darrow flinching away, then holding still, exhausted, at the tumbler's open door" style="height:100%; object-position: 60% 50%" />
+          <div class="bubble pos-tr"><small>Darrow</small>Help me up to what? To where?</div>
+          <div class="bubble quiet pos-bl"><small>Ralph</small>To — to the tumbler. Only to the tumbler. I promise you that much.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·13 · Harmony -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-24.webp" alt="The masked woman, confident, a mocking tilt to her head, eyes amused behind the mask, while Darrow stares at her, wary" style="height:100%; object-position: 50% 25%" />
+          <div class="narr pos-tl">The woman is confident and mocking. The man is timid. Darrow does not know either of them.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>You look terrible, Helldiver. Dead men usually do, I suppose. Can you walk?</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Who are you? Where is my uncle? Where is Narol?</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Questions later. Walking now. The tumbler is waiting.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·14 · Ralph slips -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-23.webp" alt="At the tumbler doorway, Ralph helping Darrow up, nervous, talking too fast, while Harmony's eyes snap toward him in warning" style="height:100%; object-position: 70% 40%" />
+          <div class="narr pos-tl">The man, Ralph, is timid — and he talks too much.</div>
+          <div class="bubble pos-tr"><small>Ralph</small>Do not worry, Darrow. Dancer will — I mean, the man we are taking you to will explain everything.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Dancer. You said Dancer. Who is Dancer?</div>
+          <div class="bubble quiet pos-br"><small>Ralph</small>I did not — I mean, I should not have — Harmony, I did not mean to —</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·15 · Harmony scolds -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-24.webp" alt="Harmony, one hand on Ralph's shoulder, eyes hard behind the mask, then softening into a smirk as she turns back to Darrow" style="height:100%; object-position: 50% 35%" />
+          <div class="bubble pos-tr"><small>Harmony</small>Ralph. Breathe. You have already said the name, so there is no unsaying it now.</div>
+          <div class="bubble quiet pos-bl">Yes, Helldiver. We are taking you to Dancer. You will meet him soon enough.</div>
+          <div class="thought pos-br">Dancer. A name, at last. A name is more than I have had since the trapdoor.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·16 · Sons of Ares -->
+        <figure class="panel mirror" data-panel>
+          <img src="assets/img-05.webp" alt="Darrow in the tumbler doorway, eyes sharpening, grief giving way to a first spark of recognition" />
+          <div class="narr pos-tl">Darrow guesses who they are.</div>
+          <div class="bubble pos-tr"><small>Darrow</small>The Sons of Ares. You are the Sons of Ares — the ones the holoCan blames for every bombing.</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>The holoCan blames us for the weather too. You will learn to stop believing it.</div>
+          <div class="bubble quiet pos-br"><small>Darrow</small>Then why take me? I am a dead miner. I am nothing to anyone now.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·17 · a mission -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-23.webp" alt="Inside the tumbler, Harmony leaning forward, mask still on, her voice dropping from mockery into something serious, Darrow listening despite himself" style="height:100%; object-position: 50% 60%" />
+          <div class="narr pos-tl">Harmony tells him Ares has a mission for him.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>Ares has a mission for you, Helldiver. That is why you are breathing. That is why Narol risked everything to bury you alive.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Ares. A god from old stories. You want me to believe a god has a mission for me?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·17b · a mission, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-23.webp" alt="The tumbler's dark interior, tunnelroad lights strobing past, Darrow dirt-covered opposite Harmony" style="height:100%; object-position: 40% 30%" />
+          <div class="bubble pos-tr"><small>Harmony</small>Believe what you like. You are alive, and the dead do not get missions. That is the whole of it.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>And if I refuse this mission? If I want nothing but my grave back?</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Then you can have it. But you will have to dig it yourself this time.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·18 · the grab -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-09.webp" alt="Tight shot of hands: Darrow's scarred hand suddenly grabbing Harmony's wrist, hard, holding her still, her eyes widening behind the mask" style="height:100%; object-position: 30% 50%" />
+          <div class="narr pos-tl">Darrow grabs her hand — and she lets him, for a moment, before she answers.</div>
+          <div class="bubble pos-bl"><small>Darrow</small>Then look at me when you say it. No mask. If you are taking me to die a second time, I want to see the face of it.</div>
+          <div class="bubble quiet pos-tr"><small>Harmony</small>Let go, Helldiver. I will show you. But you will wish I had not.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·19 · the scar -->
+        <figure class="panel dusk" data-panel>
+          <img src="assets/img-24.webp" alt="Harmony removing her mask: her face partly scarred by a steam burn, one side smooth, the other ridged and pink, her eyes steady and unashamed" />
           <div class="nameplate pos-bl">Harmony<small>Sons of Ares</small></div>
-          <div class="bubble pos-tr">Easy, Helldiver. Ares has a mission for you.</div>
+          <div class="narr pos-tl">She removes her mask, revealing a face partly scarred by a steam burn.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>There. Steam did this, in the deep tunnels. The mines mark everyone, sooner or later. You know that better than most.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 15 · Sons of Ares -->
-        <figure class="panel mirror" data-panel>
-          <img src="assets/img-23.webp" alt="Darrow staring, mud and disbelief on his face, the tumbler's light on him" />
-          <div class="thought pos-tr">Sons of Ares. The bombers the holoCan blames for everything.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 16 · Ralph blurts -->
+        <!-- E2·19b · the scar, continued -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-27.webp" alt="Harmony's scarred face in profile, patience visibly ending" style="height:100%; object-position: 50% 25%" />
-          <div class="bubble pos-tr"><small>Ralph, blurting it out</small>Dancer'll explain — he's been waiting—</div>
-          <div class="bubble quiet pos-bl"><small>Harmony</small>Ralph. Mouth. Shut.</div>
+          <img src="assets/img-24.webp" alt="Darrow's grip loosening, his face softening from anger into something like recognition, Harmony unflinching" style="height:100%; object-position: 50% 45%" />
+          <div class="bubble pos-tr"><small>Darrow</small>I am sorry. I should not have grabbed you.</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>You are grieving and you are angry. I would have grabbed me too.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 17 · the scar -->
-        <figure class="panel dusk" data-panel>
-          <img src="assets/img-27.webp" alt="Harmony in dimmer light, mask fully off, the steam scar plain across her cheek" />
-          <div class="bubble quiet pos-bl"><small>Harmony</small>The scar's from steam. The mines sign everyone's face.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 18 · the checkpoint -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-28.webp" alt="A mining checkpoint in the tunnel: Gray guards with lanterns at a barrier gate, the tumbler waiting with headlights on" />
-          <div class="narr pos-tl">A mining checkpoint. One passcode, and the gate opened like we belonged.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 19 · pray past -->
-        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-28.webp" alt="The Gray guards at their lanterns, bored, waving the vehicle through" style="height:100%; object-position: 18% 55%" />
-          <div class="bubble quiet pos-br"><small>Harmony</small>Mine Grays are nothing. Pray past the elite. Pray past the Obsidians.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 20 · he stays -->
+        <!-- E2·20 · the drive -->
         <figure class="panel mirror" data-panel>
-          <img src="assets/img-26.webp" alt="The tumbler speeding on through the tunnel dark, red dust streaming past the open back" />
-          <div class="thought pos-tl">I looked at the door. At the road rushing under it. Eo said: live for more. I stayed.</div>
+          <img src="assets/img-23.webp" alt="Inside the moving tumbler, tunnelroad lights strobing past the windows, Darrow staring out at the dark, Harmony's scarred face half-lit beside him" />
+          <div class="narr pos-tl">During the drive, Darrow remains consumed by Eo's death. The world moves past the windows, and he barely sees it.</div>
+          <div class="thought pos-bl">Eo is in the garden, under the dirt, with half a flower at her heart. And I am riding away from her.</div>
+          <div class="thought pos-br2">Every kilometre takes me further from the only grave I ever dug.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 21 · the warehouse -->
+        <!-- E2·21 · the traffic -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow's face fixed on the traffic streaming past the tumbler window, his hand resting on the door handle, his breathing quickening" style="height:100%; object-position: 50% 40%" />
+          <div class="thought pos-tl">The door. The traffic. One move and it is over — one move and I am with her again.</div>
+          <div class="thought pos-bl2">No one would stop me in time. No one could blame me. Not after what I watched.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·22 · staying -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-09.webp" alt="Darrow's hand on the door handle — shaking, then slowly, deliberately letting go, knuckles white, then easing" style="height:100%; object-position: 60% 30%" />
+          <div class="narr pos-tl">He briefly thinks about throwing himself into traffic — but he stays in the tumbler.</div>
+          <div class="thought pos-bl">She wanted more for me. More than dying beside her. More than this grief.</div>
+          <div class="thought pos-br2">If I die now, her last words die with me. I stay. I stay, and I do not know why yet.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·23 · Harmony watches -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-24.webp" alt="Harmony watching Darrow from across the tumbler, her mocking edge gone, her scarred face quiet and knowing, not reaching for him" style="height:100%; object-position: 50% 55%" />
+          <div class="narr pos-tl">Harmony says nothing. She has seen this look before — on Reds who lost everything and kept walking anyway.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>You stayed. Good. The ones who stay are the ones Ares can use.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>I did not stay for Ares. I stayed for her.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·23b · Harmony watches, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-24.webp" alt="Harmony, matter-of-fact, letting him sit with it as the tunnelroad lights pass over them both" style="height:100%; object-position: 50% 65%" />
+          <div class="bubble pos-tr"><small>Harmony</small>Then stay for her. That is enough to start with.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>And if it stops being enough?</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Then we will find you something else to stay for. One thing at a time, Helldiver.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·24 · what Narol did -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-23.webp" alt="Darrow turning to Harmony, voice low and urgent, hands clasped tight to stop them shaking, the tunnelroad lights passing over their faces in rhythm" style="height:100%; object-position: 40% 35%" />
+          <div class="bubble pos-tr"><small>Darrow</small>Tell me one thing, at least. Narol — did he know? Did he plan the hanging from the start?</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>That is Dancer's story to tell, not mine. I only drive the tumbler, Helldiver.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·24b · what Narol did, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-23.webp" alt="Darrow staring at his clasped hands, the weight of it landing, Harmony watching the road" style="height:100%; object-position: 55% 65%" />
+          <div class="bubble pos-tr"><small>Darrow</small>Then he buried me alive on purpose. He let me think I was dying.</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>You are breathing because of him. Ask Dancer for the rest. That part is not mine to tell.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·25 · the checkpoint ahead -->
         <figure class="panel" data-panel>
-          <img src="assets/img-29.webp" alt="A lone small figure standing in the vast dark of a utility warehouse, a half-open door spilling light behind him" />
-          <div class="narr pos-tl">Off the tunnelroad. A warehouse complex, dark and ordinary.</div>
+          <img src="assets/img-25.webp" alt="Through the tumbler windshield: a lightly guarded mining checkpoint ahead on the tunnelroad, Grays at a barrier, lamps and a scanner post, the tumbler slowing" />
+          <div class="narr pos-tl">A lightly guarded mining checkpoint ahead. Darrow tenses — Grays, a barrier, a scanner.</div>
+          <div class="bubble pos-tr"><small>Ralph</small>Checkpoint. Oh — oh, this is the one. Harmony, the code — do you have the code?</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>I always have the code, Ralph. Sit still, Helldiver. Look bored. Dead men look bored.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 22 · garage -->
+        <!-- E2·26 · the passcode -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-25.webp" alt="A gray-haired Tinpot scanning a panel on the tumbler's side, then waving them through the gate without a word, the guards at their lanterns bored" style="height:100%; object-position: 18% 55%" />
+          <div class="narr pos-tl">The Tinpot scans the tumbler and waves them through. No words are exchanged — the passcode does the talking.</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Easy. We have a passcode — and mine Tinpots never look twice.</div>
+          <div class="thought pos-bl">That is all it takes. A scan, a wave — and the Society's wall opens like a door.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·27 · choosing to live — the payoff -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-05.webp" alt="Darrow's face as the tumbler pulls away from the checkpoint, tunnelroad lights washing over him, eyes wet but steady now, jaw set, the scarlet headband clenched in his fist" />
+          <div class="narr pos-tl">He is through the checkpoint, alive, riding toward a stranger named Dancer — because Eo wanted more for him.</div>
+          <div class="thought pos-bl">I am alive. She wanted more, and I am alive. Whatever comes next, I face it breathing.</div>
+          <div class="thought pos-br2">For her. For the garden. For the headband in my hand. I stay.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E2·28 · ordinary Grays -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-25.webp" alt="The checkpoint falling behind them in the tunnel dark as Harmony explains, matter-of-fact, while Ralph drives on" style="height:100%; object-position: 60% 60%" />
+          <div class="narr pos-tl">Harmony explains the checkpoint: ordinary mine Grays are less dangerous than elite Grays or Obsidians.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>Those were mine Grays — bored, underpaid, half-asleep. The elite Grays are different. And Obsidians — never let an Obsidian look at you twice.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·28b · ordinary Grays, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-24.webp" alt="Harmony turning back to Darrow, filing the lesson away in him the way a Helldiver learns new ground" style="height:100%; object-position: 50% 75%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Why tell me this?</div>
+          <div class="bubble pos-br"><small>Harmony</small>Because from here on, knowing which enemy you are facing is the difference between living and dying.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·29 · off the main road -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-17.webp" alt="The tumbler leaving the main tunnelroad, turning down a darker side passage toward a utility-warehouse complex, the lights thinning out" />
+          <div class="narr pos-tl">The tumbler leaves the main tunnelroad and enters a utility-warehouse complex.</div>
+          <div class="thought pos-bl">Off the maps now. Off the roads the Grays bother to patrol. This is where rebels hide — in the places no one wants.</div>
+          <div class="bubble quiet pos-br"><small>Ralph</small>We are nearly there. Just — just stay close to Harmony when we stop.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·30 · the complex -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-17.webp" alt="The utility-warehouse complex: low gray buildings, loading bays, a few dim lamps, a tumbler pulling into a yard — cold, quiet, industrial, no signs, no names" style="height:100%; object-position: 50% 30%" />
+          <div class="narr pos-tl">A utility-warehouse complex. No signs. No names. A place built to be forgotten.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>Out. Quick and quiet. Do not look around like a tourist, Helldiver.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>I have never seen a place so empty that still feels watched.</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Good. That feeling will keep you alive.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·31 · on foot -->
         <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
-          <img src="assets/img-29.webp" alt="The warehouse floor at ground level: crates, cables, machinery in shadow" style="height:100%; object-position: 50% 88%" />
-          <div class="bubble whisper pos-tr">Garage. Quiet now.</div>
+          <img src="assets/img-17.webp" alt="On foot between the warehouses: crates, cables, machinery in shadow, Harmony leading, Ralph glancing over his shoulder behind them" style="height:100%; object-position: 50% 88%" />
+          <div class="narr pos-tl">On foot now, between the warehouses — Harmony in front, Ralph watching their backs.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 23 · inside -->
+        <!-- E2·32 · the garage door -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-17.webp" alt="A plain garage door in a warehouse wall, Harmony stopping before it with one hand raised, Darrow behind her breathing hard, dirt still on his face" style="height:100%; object-position: 20% 60%" />
+          <div class="narr pos-tl">Harmony stops before a plain garage door. Behind it, the man Ralph named by accident.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>In here. Whatever you think you know about why you are alive — leave it outside this door.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>And if I do not like what is inside?</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Then you walk back out into the dark, and you die properly next time. Your choice.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·33 · the door opens -->
         <figure class="panel" data-panel>
-          <img src="assets/img-30.webp" alt="Inside the hidden base: red-haired Reds gathered around a lamplit table covered in maps" />
-          <div class="narr pos-tl">Inside: lamps, maps, and Reds who do not exist on any roll.</div>
+          <img src="assets/img-26.webp" alt="The garage door rolling up, warm lamplight and voices spilling out of a lived-in place, Darrow squinting against it with one hand raised" />
+          <div class="narr pos-tl">The door opens. Warm light, voices, a lived-in place — the first warm light since the grave.</div>
+          <div class="thought pos-bl">Light. Voices. People who are not Grays. I forgot what a room full of living Reds sounds like.</div>
+          <div class="bubble pos-br"><small>Harmony</small>Come on, Helldiver. You have been dead long enough.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 24 · the empty grave -->
+        <!-- E2·34 · inside -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
+          <img src="assets/img-26.webp" alt="Inside the garage, Sons of Ares moving about their work — Reds in practical clothes, working, talking low, watching the dirt-covered dead man walk in" style="height:100%; object-position: 22% 45%" />
+          <div class="narr pos-tl">Inside, the Sons of Ares move about their work — Reds, watching the dead man walk in.</div>
+          <div class="thought pos-bl">They look at me the way Lambda looked at me after the Laurel. Like I am something they have been waiting for.</div>
+          <div class="thought pos-br2">I am not. I am only a miner who should be dead.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·35 · what do they want -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow's face, eyes darting across the room, fear and anger rising together, Harmony stepping beside him, steady" style="height:100%; object-position: 50% 45%" />
+          <div class="bubble pos-tr"><small>Darrow</small>Harmony. Tell me straight — what do they want from me? A mission, you said. What mission?</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>Dancer tells you that. Not me. I only brought you to the door.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·35b · what do they want, continued -->
+        <figure class="panel crop mirror" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow pressing her, dirt-covered and unwilling to be handed from one secret to the next" style="height:100%; object-position: 50% 50%" />
+          <div class="bubble pos-tr"><small>Darrow</small>You brought me through a checkpoint, past Grays, into a warehouse. You owe me more than a door.</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>I owe you a door, Helldiver. What is behind it, you owe yourself.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·36 · the wait -->
         <figure class="panel mirror" data-panel>
-          <img src="assets/img-20.webp" alt="Behind him, the shallow grave sits empty, dirt settling" />
-          <div class="narr pos-bl">Behind me, the dirt settled over an <span class="red">empty</span> grave.</div>
+          <img src="assets/img-26.webp" alt="Harmony guiding Darrow deeper into the garage, past worktables and crates, toward a back room, Ralph peeling away relieved" />
+          <div class="narr pos-tl">Harmony directs Darrow deeper into the garage — toward the back room, and the man inside it.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>He has been waiting for you, Helldiver. Longer than you think.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Waiting for a dead man. That is a strange thing to wait for.</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>He waited for Eo's husband. That is not strange at all.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 25 · black -->
-        <figure class="panel black-panel" data-panel>
-          <div class="narr">Whatever Ares wanted with a dead man, it was in the <span class="red">next room</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 26 · meet Dancer -->
+        <!-- E2·37 · the back room -->
         <figure class="panel snub" data-panel>
-          <img src="assets/img-31.webp" alt="In near-darkness ahead, an older Red sits waiting in lamplight — Dancer" />
+          <img src="assets/img-27.webp" alt="The back room doorway, warm light from within, a figure's silhouette just out of clear sight, Darrow stopped at the threshold with one hand on the doorframe" />
+          <div class="narr pos-tl">The back room. A silhouette in the warm light. Darrow stops at the threshold.</div>
+          <div class="thought pos-bl">Whoever is in there knows why I am alive. Knows why Narol buried me. Knows why Eo had to die and I did not.</div>
+          <div class="bubble quiet pos-br"><small>Harmony</small>Go on. He does not bite. Much.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E2·38 · time to meet Dancer — cliffhanger -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-27.webp" alt="Harmony, scarred and certain, gesturing Darrow through the doorway toward the warm light of the back room and the waiting silhouette" />
           <div class="bubble quiet pos-bl"><small>Harmony</small>Time to meet Dancer.</div>
         </figure>
         <div class="gap huge"></div>
 
-        <!-- 1 · the base -->
+        <!-- E3·1 · the base -->
         <figure class="panel" data-panel>
-          <img src="assets/img-30.webp" alt="The Sons of Ares hidden base: a dozen Reds around a lamplit table of maps in a carved-out mine chamber" />
-          <div class="narr pos-tl">A base that isn't on any map. Reds who aren't on any roll.</div>
+          <img src="assets/img-26.webp" alt="The Sons of Ares hidden base, a back room in the garage in warm lamplight: Reds moving about their work, and in the centre an older Red waiting — Dancer, pitviper scars, his left arm damaged" />
+          <div class="narr pos-tl">The Sons of Ares hidden base. Dancer waits in the back room — an older Red, pitviper scars, a damaged left arm, and the loyalty of the Sons gathered around him.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 2 · Dancer -->
+        <!-- E3·2 · Dancer, first look -->
         <figure class="panel" data-panel>
-          <img src="assets/img-31.webp" alt="Dancer: an older Red with pitviper scars, graying red hair, and a bandaged, ruined arm, calm in the lamplight" />
+          <img src="assets/img-27.webp" alt="Dancer in warm lamplight: weathered face, pitviper scars pale against his skin, eyes steady and kind and tired, his damaged left arm hanging at his side, studying Darrow" />
           <div class="nameplate pos-bl">Dancer<small>Of the Sons of Ares</small></div>
-          <div class="bubble pos-tr">Ares asked for you by name, Helldiver.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>So. The Helldiver. You are smaller than I pictured you, and taller than I feared. Sit, Darrow. You have earned a chair.</div>
+          <div class="thought pos-bl2">Old. Scarred. Broken in the arm and still standing straight. This is the man they follow.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 3 · why not her -->
+        <!-- E3·3 · Ares asked -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-26.webp" alt="Dancer leaning forward, hands clasped, voice low and plain, while Darrow sits opposite, dirt-covered, fists clenched on his knees, Harmony by the door" style="height:100%; object-position: 50% 50%" />
+          <div class="narr pos-tl">Dancer says Ares specifically asked them to risk extracting Darrow.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Ares asked for you by name, Darrow. That is why we risked the checkpoint, the Grays, the whole of it — to pull one dead miner out of the ground.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Ares. A name from old stories. Why would a god want a Helldiver?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·3b · Ares asked, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer, unhurried, answering the boy's disbelief without flinching" style="height:100%; object-position: 50% 30%" />
+          <div class="bubble pos-tr"><small>Dancer</small>Because Helldivers do what others will not. Because you already proved it, on the drill and on the gallows.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·4 · the question -->
         <figure class="panel snub" data-panel>
-          <img src="assets/img-23.webp" alt="Darrow's face hard with grief and fury in the cold light of the base" />
-          <div class="bubble pos-tr">You pulled me out. Why not <em>her</em>?</div>
+          <img src="assets/img-05.webp" alt="Darrow's face, grief breaking open into rage, eyes wet and wide, hands shaking on his knees, the lamplight catching the tears before they fall" />
+          <div class="thought pos-tl">He says my name like he knows me. He does not know me. He knows a dead girl's husband.</div>
+          <div class="bubble pos-br"><small>Darrow</small>Then answer me this, old man. Why did you save me — and not her?</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 4 · martyrs -->
+        <!-- E3·5 · why not Eo -->
+        <figure class="panel crop mirror" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow half-rising from his chair, pointing back toward the door, toward Lykos, toward the garden grave, while Dancer stays seated and steady" style="height:100%; object-position: 50% 38%" />
+          <div class="narr pos-tl">Darrow demands to know why they saved him but not Eo.</div>
+          <div class="bubble pos-tr"><small>Darrow</small>She was the brave one. She was the one with the dream. I was only her husband. Why am I breathing and she is in the dirt?</div>
+          <div class="bubble quiet pos-bl">You could have taken her. You could have saved her. You chose me instead. Why?</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·6 · martyrs are common -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-27.webp" alt="Harmony's scarred face, flat and unmoved" style="height:100%; object-position: 50% 22%" />
-          <div class="bubble quiet pos-br"><small>Harmony</small>Martyrs are common, Helldiver.</div>
+          <img src="assets/img-24.webp" alt="Harmony, scarred face unsentimental, arms crossed, eyes on Darrow without flinching — not cruel, but worn down by too many deaths to soften this one" style="height:100%; object-position: 50% 22%" />
+          <div class="narr pos-tl">Harmony dismisses martyrs as common.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>Martyrs are common, Helldiver. Every clan has one. Every year, another brave Red dies beautifully — and nothing changes.</div>
+          <div class="bubble quiet pos-bl">Your wife died well. That does not make her rare. It makes her one of hundreds.</div>
+          <div class="thought pos-br">She says it so easily. As if Eo were a number. As if I did not hold her feet in my hands.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 5 · the attack stopped -->
+        <!-- E3·7 · the attack -->
         <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
-          <img src="assets/img-30.webp" alt="The gathered Sons around the table, heads turning as the confrontation flares and dies" style="height:100%; object-position: 22% 45%" />
-          <div class="narr pos-bl">I went at her. Dancer ended it before it started.</div>
+          <img src="assets/img-26.webp" alt="Darrow lunging at Harmony, hands reaching for her, face twisted with grief and rage, chairs scraping as the gathered Sons rise to intervene" style="height:100%; object-position: 22% 45%" />
+          <div class="narr pos-tl">Darrow attacks her.</div>
+          <div class="bubble pos-tr"><small>Darrow</small>Take that back. Take it back, or I will make you take it back.</div>
+          <div class="bubble quiet pos-bl"><small>Harmony</small>Come on, then. Grief is not an excuse for a coward's swing.</div>
+          <div class="thought pos-br">I do not want to hit her. I want to hit the world that let Eo die. She is the nearest part of it.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 6 · the offer -->
+        <!-- E3·8 · Dancer stops it -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-31.webp" alt="Close on Dancer's weathered face, steady and unsentimental" style="height:100%; object-position: 50% 18%" />
-          <div class="bubble pos-tr">I can't give her back. I can offer you justice.</div>
+          <img src="assets/img-27.webp" alt="Dancer between them, his good arm raised, his voice cutting through the scuffle without shouting, Darrow frozen mid-lunge, breathing hard" style="height:100%; object-position: 50% 18%" />
+          <div class="narr pos-tl">Dancer stops the confrontation.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Enough. Both of you. There will be no fighting in this room — not over her, and not over grief.</div>
+          <div class="bubble quiet pos-bl">Sit down, Darrow. I will not have Eo's husband bleed on my floor before he has heard me out.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 7 · wounds cleaned -->
+        <!-- E3·8b · Dancer stops it, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer holding the room, calm, while Darrow sinks back into the chair" style="height:100%; object-position: 50% 45%" />
+          <div class="bubble quiet pos-tr"><small>Darrow</small>She called my wife common.</div>
+          <div class="bubble pos-bl"><small>Dancer</small>She called death common. There is a difference. Sit.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·9 · what he can offer -->
+        <figure class="panel crop mirror" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer leaning in, face close to Darrow's, earnest and plain, while Darrow sits with his head bowed, hands shaking in his lap, the room quiet behind them" style="height:100%; object-position: 50% 25%" />
+          <div class="narr pos-tl">Dancer says that although he cannot answer for Ares or restore Eo, he can offer Darrow justice.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>I cannot answer for Ares. I cannot give her back to you. No one can do that — not me, not Ares, not any god you name.</div>
+          <div class="bubble quiet pos-bl">What I can offer you is justice. Not her life. Justice for her death. That is all I have, and I am offering it honestly.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·9b · the offer, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Darrow lifting his head, testing the word, Dancer waiting without pushing" style="height:100%; object-position: 50% 55%" />
+          <div class="bubble quiet pos-tr"><small>Darrow</small>Justice. You say the word like it is a thing I can hold.</div>
+          <div class="bubble pos-bl"><small>Dancer</small>It is a thing you can work for. That is more than grief gives you.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·10 · cleaning the wounds -->
         <figure class="panel dusk" data-panel>
-          <img src="assets/img-27.webp" alt="Harmony in softer light, mask off, at work cleaning grave-dirt and rope-burn from a prisoner's skin" />
-          <div class="narr pos-bl">She cleaned my wounds like it was ordinary work. Maybe, for the Sons, it is.</div>
+          <img src="assets/img-24.webp" alt="Harmony cleaning Darrow's wounds — the rope burn at his neck, the cuts from the grave dirt — with a cloth and water, efficient and gentle despite the fight a moment ago" />
+          <div class="narr pos-tl">After Harmony cleans Darrow's wounds, Darrow showers off the grave dirt and changes into clean clothes the Sons provide — the half-haemanthus tucked into the clean pocket. Then Dancer explains what Narol did.</div>
+          <div class="bubble pos-tr"><small>Harmony</small>Hold still. The neck is raw, but it will heal. The dirt in these cuts will not, if I leave it there.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 8 · Narol -->
-        <figure class="panel mirror" data-panel>
-          <img src="assets/img-30.webp" alt="The base from the other side: lamps, maps, and the quiet machinery of a rebellion" />
-          <div class="narr pos-tl">Narol — drunk, useless Narol — had been the Sons' man for years. At my hanging, he ran a jammer. And a flask.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 9 · the test -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-32.webp" alt="Two worn cards face up on a scarred wooden table, a calloused hand hovering over them in lamplight" />
-          <div class="narr pos-tl">Then he tested me. Two cards. <span class="red">Find the lamb.</span></div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 10 · both scythes -->
+        <!-- E3·10b · wounds, continued -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-32.webp" alt="Close on the two cards: both are marked with the same hand-drawn scythe" style="height:100%; object-position: 35% 62%" />
-          <div class="thought pos-tr">Both cards were scythes. So I ate mine.</div>
+          <img src="assets/img-24.webp" alt="Harmony at work, unhurried, Darrow sitting still with his eyes down, jaw clenched against the sting" style="height:100%; object-position: 50% 60%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>You clean the wounds of men you just insulted. Is that a habit of yours?</div>
+          <div class="bubble pos-br"><small>Harmony</small>It is a habit of people who fight beside each other. You will learn it.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 11 · outlier -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-04.webp" alt="Scarred hands flat on the table beside the remaining scythe card" />
-          <div class="narr pos-bl">Called it the lamb. Showed him the scythe he'd left himself.</div>
-          <div class="bubble quiet pos-br"><small>Dancer</small>…Outlier.</div>
+        <!-- E3·11 · Narol, the informer -->
+        <figure class="panel mirror" data-panel>
+          <img src="assets/img-26.webp" alt="Dancer speaking low, Darrow listening with his head up now, the cleaned wounds visible at his neck, Harmony's hands pausing on the cloth" />
+          <div class="narr pos-tl">Dancer explains that Narol has long been an informer for the Sons.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Your uncle has been ours for years, Darrow. Long before the Laurel, long before the garden. He carried word for us out of Lykos.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 12 · Ares in the Greek -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-31.webp" alt="Dancer speaking in the lamplight, the ruined arm resting still" />
-          <div class="narr pos-bl">Ares in the Greek, he said. Not Mars. The god under the marble — the violence the Society hides.</div>
+        <!-- E3·11b · Narol, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer, steady, letting the boy catch up with the uncle he never really knew" style="height:100%; object-position: 50% 65%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Narol? My uncle Narol — the man who drinks and shouts and drills? He was one of yours all along?</div>
+          <div class="bubble pos-br"><small>Dancer</small>The loud ones make the best cover. No Gray ever suspects the drunk.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 13 · Rhea -->
-        <figure class="panel snub" data-panel>
-          <img src="assets/img-12.webp" alt="The colony square in gray memory-light: the Society's order, enforced in public" />
-          <div class="narr pos-tl">The Ash Lord burned <span class="red">Rhea</span>, and the Society called the ashes order.</div>
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 14 · the true broadcast -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-15.webp" alt="Eo's face as she sang — the footage the Sons stole back from the censors and showed to all of Mars" />
-          <div class="narr pos-tl">His Greens stole the censors' cut of Eo's death and gave Mars the true one.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 15 · Persephone -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-16.webp" alt="Red faces in a crowd, heads lifting — the townships whispering a new name for the girl who sang" />
-          <div class="narr pos-bl">Now the townships whisper a new name for her. <span class="red">Persephone</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 16 · her name -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-23.webp" alt="Darrow in the gold-tinged light of the base, jaw set" />
-          <div class="thought pos-bl">Her name is Eo. Eo of Lykos.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 17 · half a flower -->
-        <figure class="panel crop fallen" data-panel style="aspect-ratio: 16/10">
-          <img src="assets/img-01.webp" alt="The haemanthus, petals darkening — half of it buried with Eo, half of it carried" style="height:100%; object-position: 50% 35%" />
-          <div class="narr pos-bl">I keep half her flower. They can keep their goddess.</div>
-        </figure>
-        <div class="gap big"></div>
-
-        <!-- 18 · do you want to die -->
+        <!-- E3·12 · the jammer -->
         <figure class="panel crop dusk" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-31.webp" alt="Dancer's face in shadow, asking the question plainly" style="height:100%; object-position: 50% 15%" />
-          <div class="bubble quiet pos-br">Do you still want to die?</div>
+          <img src="assets/img-13.webp" alt="Flashback, desaturated, dusk light on the scaffold: Narol beside Darrow, flask in hand, winking — and, small in his other hand, a jammer device, its light blinking" style="height:100%; object-position: 50% 15%" />
+          <div class="narr pos-tl">Dancer explains that Narol used a jammer during Darrow's hanging.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>On the scaffold, Narol carried a jammer — it shut off their ancient cameras while he pulled your feet. The drug in the flask did the rest.</div>
+          <div class="thought pos-bl">The wink. The flask. The hands on my feet. It was all planned — and he never told me, because telling me would have killed us both.</div>
+          <div class="bubble quiet pos-br"><small>Darrow</small>He let me believe I was dying. He let me say goodbye to everything.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 19 · Augustus -->
+        <!-- E3·13 · why the informers -->
         <figure class="panel" data-panel>
-          <img src="assets/img-25.webp" alt="Extreme close-up of Darrow's red eye, hard now, decided" />
-          <div class="narr pos-tc">No. I want <span class="red">Augustus</span>.</div>
+          <img src="assets/img-27.webp" alt="Dancer's face, steady, explaining how the Sons find their people, Darrow's hands still now, listening" />
+          <div class="bubble pos-tr"><small>Dancer</small>Narol was one of our informers. His work was to feed us word from Lykos — and to help us find the outliers, the best of Red still in the mines.</div>
+          <div class="bubble quiet pos-bl">That is how we found you, Darrow. Not by luck. By watching for the ones who do what others will not.</div>
+          <div class="thought pos-br">All my life I thought him weak — a drunk who lived while my father died. I was wrong about him, and I never told him so.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 20 · justice is bigger -->
-        <figure class="panel mirror" data-panel>
-          <img src="assets/img-31.webp" alt="Dancer, unhurried, refusing to let the boy settle for a small war" />
-          <div class="bubble pos-tr">Augustus is one man. Vengeance is a small country. Justice is bigger.</div>
+        <!-- E3·14 · the test, announced -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-28.webp" alt="Dancer producing two small cards, holding them face down on the scarred wooden table, watching Darrow's face while Harmony leans against the wall, interested now" />
+          <div class="narr pos-tl">Dancer tests whether Darrow is an outlier — with a rigged card game.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Before I tell you more, I need to know what you are. Not a miner. Not a husband. What you are, underneath.</div>
+          <div class="bubble quiet pos-bl">Two cards. One bears a scythe. One bears a lamb. Draw the lamb, and I will know.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 21 · tinted glasses -->
+        <!-- E3·14b · the test, continued -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-30.webp" alt="The far end of the base, where a shaft of real light falls from above" style="height:100%; object-position: 78% 35%" />
-          <div class="narr pos-bl">He gave me tinted glasses. Said my eyes weren't ready for where we were going.</div>
+          <img src="assets/img-28.webp" alt="The two worn cards face down in lamplight, Darrow frowning, wary, his scarred hand hovering" style="height:100%; object-position: 35% 40%" />
+          <div class="bubble quiet pos-tr"><small>Darrow</small>And if I draw the scythe?</div>
+          <div class="bubble pos-bl"><small>Dancer</small>Then you are like everyone else, and this conversation ends.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 22 · the window -->
+        <!-- E3·15 · the draw -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-09.webp" alt="Darrow's scarred hand drawing one card from Dancer's palm, the card face down, his fingers closing around it, breath held" style="height:100%; object-position: 50% 40%" />
+          <div class="narr pos-tl">Darrow draws a card — and looks at it, alone, where only he can see.</div>
+          <div class="thought pos-bl">A scythe. Of course it is a scythe. The reaper follows me even into a card game.</div>
+          <div class="thought pos-br2">He is watching my face. He wants the truth. Then I will give him a better one.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·16 · the eat -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow slipping the drawn card into his mouth and swallowing it, eyes on Dancer, daring him to object, Harmony straightening in surprise behind him" style="height:100%; object-position: 50% 35%" />
+          <div class="narr pos-tl">Both cards bear scythes — so Darrow secretly eats the one he draws.</div>
+          <div class="thought pos-bl">If both cards are scythes, then the game is rigged — and the only way to win a rigged game is to break it.</div>
+          <div class="bubble quiet pos-tr"><small>Harmony</small>Did he just — did he eat it? He ate the card.</div>
+          <div class="bubble quiet pos-br"><small>Dancer</small>He did. Go on, Helldiver. Finish it.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·17 · the lamb -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-28.webp" alt="Darrow standing now, pointing at the remaining card in Dancer's hand, his voice steady and clear for the first time since the grave" style="height:100%; object-position: 35% 62%" />
+          <div class="narr pos-tl">Darrow declares the card he drew was the lamb.</div>
+          <div class="bubble pos-tr"><small>Darrow</small>I drew the lamb. I ate it, so you will have to take my word — and the proof is in your hand.</div>
+          <div class="bubble quiet pos-bl">Turn over your card, Dancer. Show them all what is left.</div>
+          <div class="bubble quiet pos-br"><small>Dancer</small>Bold. Very bold, for a dead man.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·18 · the reveal -->
         <figure class="panel" data-panel>
-          <img src="assets/img-33.webp" alt="From behind: Darrow and Dancer silhouetted before an enormous window flooded with daylight, a white-and-gold surface city spread out below" />
-          <div class="narr pos-tl">Up. Past the lamps. Past the rock. Into the light.</div>
+          <img src="assets/img-09.webp" alt="Dancer's hand turning over the remaining card on the table: a scythe, stark and black — Darrow triumphant and exhausted beside it, Harmony grinning behind them" />
+          <div class="narr pos-tl">Dancer turns the remaining card. A scythe. Darrow has exposed the rig — and proven himself.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>A scythe. The only card left is a scythe — so the one you ate must have been the lamb. Or you are a liar with remarkable nerve.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Either way, I passed your test. Say it.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 23 · breath: the city -->
-        <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
-          <img src="assets/img-33.webp" alt="The surface city alone: gold domes, white spires, a river, green parks under a blue sky" style="height:100%; object-position: 50% 30%" />
+        <!-- E3·18b · outlier -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer's slow smile, the verdict delivered, the room settling around the dead man who passed" style="height:100%; object-position: 50% 75%" />
+          <div class="bubble pos-tc"><small>Dancer</small>You passed. You are an outlier, Darrow. I accept the solution — and I accept you.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·19 · Ares, not Mars -->
+        <figure class="panel mirror" data-panel>
+          <img src="assets/img-27.webp" alt="Dancer standing, explaining, gesturing upward as if to the Society above them, Darrow seated again, listening, the card test still fresh on his face" />
+          <div class="narr pos-tl">Dancer explains that the Sons invoke the Greek Ares rather than the Roman Mars — to point toward the violence beneath the Society's self-image.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>We call him Ares, not Mars. Mars is the Society's name — clean, Roman, orderly. Ares is the older name. The bloody one.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·19b · Ares, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer's weathered face in the lamplight, the ruined arm resting still, the lesson landing" style="height:100%; object-position: 50% 85%" />
+          <div class="bubble pos-tr"><small>Dancer</small>The Society dresses its violence up as order. We use the old name to remind ourselves what it really is.</div>
+          <div class="thought pos-bl">Ares. Not a god of order — a god of war. That is a name I understand.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·20 · the Conquering -->
+        <figure class="panel snub" data-panel>
+          <img src="assets/img-14.webp" alt="The colony square in gray memory-light: the Society's order, enforced in public, as Dancer tells the history of the Gold Conquering" />
+          <div class="narr pos-tl">He describes the Gold Conquering — and says the Ash Lord recently destroyed Rhea.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>The Golds did not inherit this system, Darrow. They conquered it — in blood. Cities, continents, whole worlds.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·20b · the Conquering, continued -->
+        <figure class="panel snub crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-14.webp" alt="The square again, colder, the lamplight dimming around them as if the room itself is listening" style="height:100%; object-position: 40% 60%" />
+          <div class="bubble pos-tr"><small>Dancer</small>And it is not history. The Ash Lord destroyed Rhea not long ago. The conquest is still happening, wherever Golds decide it should.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Then nothing they told us in Lykos was true. Not the pioneering. Not the sacrifice. None of it.</div>
         </figure>
         <div class="gap big"></div>
 
-        <!-- 24 · already lived in -->
+        <!-- E3·21 · the true broadcast -->
         <figure class="panel" data-panel>
-          <img src="assets/img-22.webp" alt="The living surface: green fields, forest, a river, and the white-and-gold city on the horizon" />
-          <div class="narr pos-tl">A living city. Parks. A river. Ships in a blue sky.</div>
+          <img src="assets/img-20.webp" alt="Eo's face as she sang — the true footage of her death, playing silently on a small holo in the background of the base" />
+          <div class="narr pos-tl">Dancer tells him that allied Greens replaced the edited broadcast with the true version of Eo's death across Mars.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Our Greens — allies inside their systems — took the true recording of what happened in the Common and put it on every screen on Mars.</div>
         </figure>
         <div class="gap"></div>
 
-        <!-- 25 · while we dug -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-24.webp" alt="Looking up at the towering white-and-gold spires, bright against the sky" />
-          <div class="narr pos-bl">Built centuries ago. Lived in for centuries. While we <span class="red">dug</span>.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 26 · slaves with a story -->
-        <figure class="panel" data-panel>
-          <img src="assets/img-23.webp" alt="Darrow's face lit by real daylight for the second time in his life, the city reflected on him" />
-          <div class="thought pos-bl">Not pioneers. Slaves, with a story told to us.</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 27 · black -->
-        <figure class="panel black-panel" data-panel>
-          <div class="narr">Behind me, Dancer said it <span class="red">plain</span>:</div>
-        </figure>
-        <div class="gap"></div>
-
-        <!-- 28 · the line -->
+        <!-- E3·21b · the broadcast, continued -->
         <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
-          <img src="assets/img-33.webp" alt="The two silhouettes at the great window, small against the whole bright world that was hidden from them" style="height:100%; object-position: 50% 96%" />
+          <img src="assets/img-20.webp" alt="The holo light flickering across Darrow's cheek as he watches her sing, grief and anger mixing" style="height:100%; object-position: 50% 35%" />
+          <div class="bubble pos-tr"><small>Dancer</small>Not the edited version Augustus wanted. The true one. Your wife's song. Her death. All of it, uncut.</div>
+          <div class="thought pos-bl">The whole of Mars saw her die. The whole of Mars saw what I could not stop.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·22 · Persephone -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-10.webp" alt="Red faces in a crowd, heads lifting — the townships whispering a new name for the girl who sang" />
+          <div class="narr pos-tl">People have begun calling her Persephone.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>People have begun calling her Persephone. A name from the old stories — a girl taken to the underworld, who comes back.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>No. That is not her name. Do not call her that.</div>
+          <div class="bubble quiet pos-br"><small>Dancer</small>It is the name Mars gave her, Darrow. It is spreading faster than we can track it.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·23 · Eo of Lykos -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-05.webp" alt="Darrow, tears in his eyes, voice shaking but certain, one hand over the half-haemanthus in his pocket — held on his face after the blow lands" />
+          <div class="bubble pos-tr"><small>Darrow</small>She is Eo. Eo of Lykos. My wife. Not a story, not a symbol, not Persephone.</div>
+          <div class="bubble quiet pos-bl">She was a girl who loved a garden and a sunrise and me — and they hanged her for it. That is her name. Eo.</div>
+          <div class="bubble quiet pos-br"><small>Dancer</small>Then Eo it is. In this room, she is Eo of Lykos. I will not argue with a husband about his wife's name.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·24 · do you still want to die -->
+        <figure class="panel crop dusk" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer's face in shadow, asking the question plainly, no softening, eyes locked on Darrow's" style="height:100%; object-position: 50% 15%" />
+          <div class="narr pos-tl">Dancer asks whether Darrow still wants to die.</div>
+          <div class="bubble pos-br"><small>Dancer</small>I have to ask it plainly, Darrow. Do you still want to die?</div>
+          <div class="thought pos-tl2">Do I? Yesterday I did. This morning, in the grave, I did. Now — I do not know what I want, except that it is not nothing.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>No. Not anymore. I want something else now.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·25 · kill Augustus -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-04.webp" alt="Extreme close-up of Darrow's red eye, hard now, decided, the lamplight catching the rope burn at his neck like a collar" />
+          <div class="bubble pos-tr"><small>Darrow</small>I want to kill Augustus. Nero au Augustus. The man who ordered her hanged and watched it like lunch.</div>
+          <div class="bubble quiet pos-bl">I want him to know her name when he dies. I want him to know it was Eo who killed him.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·26 · justice, not vengeance -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer shaking his head slowly, not in refusal but in correction, one hand raised, Darrow leaning forward, listening despite his rage" style="height:100%; object-position: 50% 35%" />
+          <div class="narr pos-tl">Dancer distinguishes justice from vengeance — and tells him Augustus is only one important Gold on Mars.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>That is vengeance, Darrow, not justice. Vengeance ends with one dead Gold. Justice ends with the system that made him.</div>
+          <div class="bubble quiet pos-bl">Augustus is only one important Gold on Mars. Kill him, and another takes his place by morning. You must want more than his death.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·26b · more -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-04.webp" alt="Darrow's eye again, the word landing where Eo's words already live" style="height:100%; object-position: 50% 45%" />
+          <div class="thought pos-tc">More. That word again. She said live for more. He says want more. I am tired of the word — and I cannot escape it.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·27 · the climb -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-26.webp" alt="Dancer rising and gesturing toward a stairway leading up, out of the garage base, a shaft of real light falling from above at the far end" style="height:100%; object-position: 78% 35%" />
+          <div class="narr pos-tl">Dancer takes Darrow upward — out of the hidden base, toward the surface.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Come with me, Darrow. There is one more thing you need to see before you decide anything. Up. All the way up.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·27b · the climb, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-26.webp" alt="Darrow standing, uncertain, following, Harmony straightening the collar of the clean clothes the Sons gave him" style="height:100%; object-position: 30% 55%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Up where? We are already as far from Lykos as I have ever been.</div>
+          <div class="bubble pos-br"><small>Harmony</small>Further, Helldiver. Much further. And bring your eyes with you.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·28 · the tinted glasses -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer's hand holding out a pair of tinted glasses; Darrow taking them slowly, turning them over, confused, brighter light spilling from the stairwell above" style="height:100%; object-position: 50% 50%" />
+          <div class="narr pos-tl">He gives Darrow tinted glasses.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Put these on. Your eyes have lived in lamplight all your life. What is above will blind you without them.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·28b · glasses, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-27.webp" alt="Dancer waiting, patient, the glasses in Darrow's hands between them" style="height:100%; object-position: 50% 60%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>Blind me? What is up there that could blind a man?</div>
+          <div class="bubble pos-br"><small>Dancer</small>Daylight, Darrow. Real daylight. Put them on.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·29 · into daylight -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-29.webp" alt="Darrow climbing into daylight, tinted glasses on, one hand shielding his eyes even through the lenses, the light white-gold and overwhelming, his mouth open, breath caught" />
+          <div class="narr pos-tl">He brings Darrow into daylight — real daylight, for the second time in his life, and the first time he is allowed to look at it.</div>
+          <div class="thought pos-bl">It hurts. Even through the glass, it hurts to look at. The garden sunrise was a candle next to this.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·30 · the window — the payoff -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-30.webp" alt="From behind: Darrow on his knees before a great window, hands pressed to the glass, Dancer standing beside him — below, a vast surface city of spires, parks, rivers and ships beneath a blue sky" />
+          <div class="narr pos-tl">At a window overlooking a vast surface city, Dancer stands beside him.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>Look, Darrow. Look properly. Take all of it in before you speak.</div>
+          <div class="bubble quiet pos-bl"><small>Darrow</small>A city — a whole city, up here, in the open air. With trees. With a river. With — with sky.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·30b · the window, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 16/10">
+          <img src="assets/img-30.webp" alt="The surface city alone: gold domes, white spires, a river, green parks under a blue sky" style="height:100%; object-position: 50% 30%" />
+          <div class="bubble pos-br"><small>Dancer</small>Yes. All of it. All of it, while you dug in the dark.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E3·31 · breath panel: the city -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-31.webp" alt="Breath panel: green parks and trees in full sunlight through the great window, the green and blue a different world after so many panels of rust and lamplight" />
+          <div class="narr pos-bl">Spires. Parks. Rivers. Gardens. Ships. People of many Colors beneath a <span class="red">blue sky</span>.</div>
+        </figure>
+        <div class="gap big"></div>
+
+        <!-- E3·32 · Eo was right -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-05.webp" alt="Darrow's face at the window, tinted glasses pushed up onto his forehead, tears running freely, eyes reflecting the green valley and the city, his hand flat against the glass, shaking" />
+          <div class="narr pos-tl">Darrow recognises that Eo was right to call them slaves.</div>
+          <div class="thought pos-bl">She was right. She was right about all of it, and I argued with her in the garden while the sun rose.</div>
+          <div class="thought pos-br2">We were never pioneers. We were never making Mars ready. Mars was ready — and they kept us under it anyway.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·33 · the lie, named -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-30.webp" alt="Darrow turning from the city to Dancer, face wet, voice breaking and then steadying, Dancer standing with his damaged arm at his side, letting him look" style="height:100%; object-position: 50% 60%" />
+          <div class="bubble pos-tr"><small>Darrow</small>They told us we were preparing Mars for humanity. That our children would walk in the open air one day, because of our digging.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·33b · the lie, continued -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-32.webp" alt="The living surface: green fields, forest, a river, and the white-and-gold city on the horizon — people living in the sun the whole time" />
+          <div class="bubble pos-tr"><small>Darrow</small>And all the while, there were cities up here. People living in the sun. While we starved in the dark for a lie.</div>
+          <div class="bubble quiet pos-bl"><small>Dancer</small>That is the lie, Darrow. That is the whole of it, in one window.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·34 · what Dancer does not say yet -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-27.webp" alt="Dancer's face at the window, daylight on his scars, eyes on the city below, voice quiet, Darrow watching him and waiting for the rest" />
+          <div class="bubble pos-tr"><small>Dancer</small>I will tell you the history of it — the Conquering, the Colors, all of it — when you are ready to hear it.</div>
+          <div class="bubble quiet pos-bl">For now, know only this: what you see through that glass was built on Red backs — while we were kept below, digging in the dark.</div>
+          <div class="bubble quiet pos-br"><small>Darrow</small>And Lambda never knew. My father died never knowing.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·35 · the choice returns -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-30.webp" alt="Dancer turning fully to Darrow at the window, the city bright behind them both, Darrow's face still wet but his jaw set — the same set it had on the drill" style="height:100%; object-position: 50% 96%" />
+          <div class="bubble pos-tr"><small>Dancer</small>So now you know what was taken from you. The question is what you will do with knowing it.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·35b · the choice, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-30.webp" alt="The two of them small against the bright world, Darrow's hand still on the glass" style="height:100%; object-position: 50% 75%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>I told you what I want. Augustus. His death, by my hand, with her name in his ears.</div>
+          <div class="bubble pos-br"><small>Dancer</small>And I told you — justice is larger than one Gold. Hold that thought, Darrow. Hold it against this window.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·36 · the city below -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-32.webp" alt="A living, terraformed Mars: green fields, forests, a river, and a white-and-gold city on the horizon under a blue sky — one miner against a whole world that lied to him" />
+          <div class="narr pos-tl">A vast surface city below them. A whole world, built on the labour of people who were never allowed to see it.</div>
+          <div class="thought pos-bl">One city. One window. One miner. And behind me, a whole clan still digging in the dark, believing the lie.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·37 · the glasses stay on -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-05.webp" alt="Darrow's face behind the tinted glasses, his rust-red eyes just visible through the dark lenses, the window glass darkening so the daylight stops burning — and he refuses to look away" style="height:100%; object-position: 50% 30%" />
+          <div class="narr pos-tl">Dancer darkens the windows so Darrow can look without the light burning him — and Darrow keeps the glasses on. The light still hurts, and he refuses to look away from it.</div>
+          <div class="thought pos-bl">It hurts to see it. Good. Let it hurt. I have been blind long enough.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·38 · Dancer's hand -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-30.webp" alt="Dancer's hand landing on Darrow's shoulder, steady and heavy, both of them facing the window and the bright city" style="height:100%; object-position: 50% 80%" />
+          <div class="narr pos-tl">Dancer's hand lands on his shoulder — the same gesture, once, of a crew headTalk sending a boy down a shaft. This time it holds him up.</div>
+          <div class="bubble pos-tr"><small>Dancer</small>You were buried alive, Darrow, and you climbed out. Remember that, when the next part of this gets hard.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·38b · Dancer's hand, continued -->
+        <figure class="panel crop" data-panel style="aspect-ratio: 4/3">
+          <img src="assets/img-30.webp" alt="The two silhouettes at the great window, small against the whole bright world" style="height:100%; object-position: 50% 65%" />
+          <div class="bubble quiet pos-bl"><small>Darrow</small>The next part. There is always a next part with you people.</div>
+          <div class="bubble pos-br"><small>Dancer</small>There is. And it starts with the truth you are looking at.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·39 · the truth, held -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-05.webp" alt="Darrow's face in city light for the first time, tears dried, eyes wide and clear, the half-haemanthus just visible at his pocket" />
+          <div class="thought pos-tl">Eo saw the garden and knew. I saw the city and know. The Reds were never pioneers. We were always slaves.</div>
+          <div class="bubble pos-bl"><small>Darrow</small>Show me the rest, Dancer. All of it. I am done digging in the dark.</div>
+          <div class="bubble quiet pos-br"><small>Dancer</small>Then listen well, Helldiver. Because what I tell you next changes everything.</div>
+        </figure>
+        <div class="gap"></div>
+
+        <!-- E3·40 · the Reds have been deceived — cliffhanger -->
+        <figure class="panel" data-panel>
+          <img src="assets/img-30.webp" alt="Darrow at the window, small against the vast surface city under a blue sky, Dancer beside him, his face turned back toward the reader with the city reflected in his eyes" />
+          <div class="narr pos-tl">At the window, Dancer tells him the truth the whole story has been walking toward.</div>
           <div class="shout pos-tc"><span>The Reds have been deceived.</span></div>
         </figure>
         <div class="gap big"></div>
