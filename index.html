@@ -153,20 +153,20 @@
       }
       .bubble {
         position: absolute; background: #fff; color: #111;
-        border: 3px solid #111; border-radius: 50%;
-        padding: 1.1em 1.3em; font-weight: 600; letter-spacing: 0.05em;
-        font-size: clamp(0.95rem, 3.4vw, 1.3rem); text-align: center;
-        max-width: 62%; line-height: 1.2;
+        border: 3px solid #111; border-radius: 1.5em;
+        padding: 0.75em 1.1em; font-weight: 600; letter-spacing: 0.05em;
+        font-size: clamp(0.88rem, 3vw, 1.18rem); text-align: center;
+        max-width: 56%; line-height: 1.2;
         box-shadow: 0 2px 0 rgba(0,0,0,0.25);
       }
       .bubble small { display: block; font-size: 0.68em; letter-spacing: 0.22em; color: #555; font-weight: 700; }
-      .bubble.whisper { border-style: dashed; border-width: 2px; font-size: clamp(0.85rem, 3vw, 1.1rem); }
-      .bubble.quiet { font-size: clamp(0.9rem, 3vw, 1.15rem); padding: 0.9em 1.2em; }
+      .bubble.whisper { border-style: dashed; border-width: 2px; font-size: clamp(0.8rem, 2.7vw, 1.02rem); }
+      .bubble.quiet { font-size: clamp(0.84rem, 2.8vw, 1.08rem); padding: 0.7em 1.05em; }
       .narr {
         position: absolute; background: #fff; color: #111;
         border: 3px solid #111; border-radius: 0;
         padding: 0.55em 0.85em; font-weight: 600; letter-spacing: 0.06em;
-        font-size: clamp(0.9rem, 3.2vw, 1.2rem); max-width: 78%;
+        font-size: clamp(0.86rem, 2.9vw, 1.12rem); max-width: 64%;
         line-height: 1.25;
       }
       .narr .red { color: var(--blood); }
@@ -174,15 +174,15 @@
       .thought {
         position: absolute; background: #0c0a09; color: #fff;
         font-weight: 600; letter-spacing: 0.06em; text-align: center;
-        font-size: clamp(0.9rem, 3.2vw, 1.2rem); max-width: 66%;
-        padding: 1.2em 1.5em; line-height: 1.25;
+        font-size: clamp(0.86rem, 2.9vw, 1.12rem); max-width: 58%;
+        padding: 1.4em 1.75em; line-height: 1.25;
         clip-path: polygon(50% 0%, 61% 8%, 74% 3%, 79% 13%, 92% 12%, 93% 25%, 100% 33%, 95% 45%, 100% 57%, 92% 66%, 95% 79%, 84% 84%, 82% 96%, 69% 93%, 60% 100%, 49% 93%, 37% 100%, 29% 91%, 16% 94%, 15% 81%, 4% 74%, 8% 61%, 0% 51%, 7% 40%, 2% 28%, 13% 22%, 14% 9%, 27% 11%, 34% 2%, 44% 8%);
       }
       .shout {
         position: absolute; background: #fff; text-align: center;
         font-weight: 700; letter-spacing: 0.05em;
-        font-size: clamp(1.05rem, 4vw, 1.55rem); max-width: 72%;
-        padding: 1.3em 1.6em; line-height: 1.15;
+        font-size: clamp(1rem, 3.6vw, 1.45rem); max-width: 62%;
+        padding: 1.5em 1.85em; line-height: 1.15;
         clip-path: polygon(50% 0%, 58% 10%, 70% 4%, 74% 15%, 88% 12%, 89% 26%, 100% 30%, 94% 43%, 100% 55%, 91% 64%, 95% 78%, 83% 81%, 81% 95%, 68% 90%, 59% 100%, 48% 91%, 36% 99%, 30% 88%, 17% 93%, 15% 79%, 3% 72%, 8% 58%, 0% 47%, 9% 36%, 4% 22%, 17% 19%, 20% 6%, 33% 10%, 41% 1%);
       }
       .shout span {
@@ -193,7 +193,7 @@
         position: absolute; background: #0c0a09; color: #fff;
         border-left: 6px solid var(--blood);
         padding: 0.55em 0.9em 0.5em; font-weight: 700; letter-spacing: 0.14em;
-        font-size: clamp(0.85rem, 3vw, 1.1rem); line-height: 1.2; max-width: 80%;
+        font-size: clamp(0.82rem, 2.8vw, 1.05rem); line-height: 1.2; max-width: 72%;
       }
       .nameplate small { display: block; color: var(--gold); font-size: 0.72em; letter-spacing: 0.24em; font-weight: 600; }
       .pos-tl { top: 4%; left: 4%; } .pos-tr { top: 4%; right: 4%; }
@@ -257,7 +257,7 @@
         Helldiver in the mines, and married to a girl who can see the lie.
       </p>
       <div class="meta-row">
-        <span class="chip hot">156 Panels</span>
+        <span class="chip hot">155 Panels</span>
         <span class="chip">New pages: 3 a day</span>
       </div>
       <a class="btn" href="#reader">Start Reading ↓</a>
@@ -1652,6 +1652,61 @@
         window.addEventListener("scroll", onScroll, { passive: true });
         window.addEventListener("resize", onScroll);
         onScroll();
+      })();
+    </script>
+    <script>
+      /* Lettering auto-fit: if a panel's boxes overlap each other or spill
+         outside the panel, shrink that panel's lettering step by step until
+         everything fits. Runs on load, when fonts arrive, as panel images
+         load (panel heights settle), and on resize. */
+      (function () {
+        var BOX = ".bubble, .narr, .thought, .shout, .nameplate";
+        function hit(a, b) {
+          return !(a.right <= b.left + 2 || b.right <= a.left + 2 ||
+                   a.bottom <= b.top + 2 || b.bottom <= a.top + 2);
+        }
+        function fitPanel(panel) {
+          var boxes = Array.prototype.slice.call(panel.querySelectorAll(BOX));
+          if (!boxes.length) return;
+          boxes.forEach(function (b) { b.style.fontSize = ""; });
+          var bases = boxes.map(function (b) {
+            return parseFloat(window.getComputedStyle(b).fontSize);
+          });
+          var scale = 1;
+          for (var step = 0; step < 16; step++) {
+            var pr = panel.getBoundingClientRect();
+            var rects = boxes.map(function (b) { return b.getBoundingClientRect(); });
+            var bad = false;
+            for (var i = 0; i < rects.length && !bad; i++) {
+              var r = rects[i];
+              if (r.left < pr.left - 1 || r.right > pr.right + 1 ||
+                  r.top < pr.top - 1 || r.bottom > pr.bottom + 1) bad = true;
+              for (var j = i + 1; j < rects.length && !bad; j++) {
+                if (hit(r, rects[j])) bad = true;
+              }
+            }
+            if (!bad) return;
+            scale *= 0.93;
+            var s = Math.max(scale, 0.55);
+            boxes.forEach(function (b, i) { b.style.fontSize = (bases[i] * s) + "px"; });
+            if (scale <= 0.55) return;
+          }
+        }
+        function fitAll() {
+          Array.prototype.forEach.call(document.querySelectorAll("[data-panel]"), fitPanel);
+        }
+        var timer = null;
+        function schedule() {
+          if (timer) return;
+          timer = setTimeout(function () { timer = null; fitAll(); }, 150);
+        }
+        window.addEventListener("load", fitAll);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+        window.addEventListener("resize", schedule);
+        Array.prototype.forEach.call(document.querySelectorAll(".panel img"), function (img) {
+          if (!img.complete) img.addEventListener("load", schedule);
+        });
+        fitAll();
       })();
     </script>
   </body>
